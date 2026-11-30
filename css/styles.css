@@ -39169,6 +39169,28 @@ main:has(.profile-header--vip-bg) {
       -ms-flex-align: center;
           align-items: center;
 }
+.hero-banners__slide--christmas .hero-banners__slide-img-title {
+  margin-bottom: -4rem;
+  margin-top: -3.2rem;
+  width: 40rem;
+  aspect-ratio: auto;
+}
+@media (max-width: 1024px) {
+  .hero-banners__slide--christmas .hero-banners__slide-img-title {
+    margin-top: 0;
+  }
+}
+@media (max-width: 480px) {
+  .hero-banners__slide--christmas .hero-banners__slide-img-title {
+    margin-bottom: -2.4rem;
+    width: 75%;
+  }
+}
+.hero-banners__slide--christmas .hero-banners__slide-info {
+  -webkit-box-align: center;
+      -ms-flex-align: center;
+          align-items: center;
+}
 
 .hero-banners__slide-img {
   position: absolute;
