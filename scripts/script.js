@@ -1347,6 +1347,15 @@ window.addEventListener('DOMContentLoaded', () => {
     });
 
     !!revealUpItems && revealUpItems.forEach(el => revealObserver.observe(el));
+
+    // Christmas tree animation
+    // const updateTree = async (id, animationName) => {
+    //     const tree = await spine.getSkeleton(id).whenReady;
+
+    //     tree.state.setAnimation(0, animationName, true);
+    // };
+    // updateTree('premium-tree','toy_2_prem');
+    // END Christmas tree animation
 })
 
 function fix100vh() {

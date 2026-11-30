@@ -251,10 +251,10 @@
 							</a>
 						</li>
 						<li class="header__nav-promo">
-							<a href="#" class="header__nav-link header__nav-link--halloween-event">
+							<a href="#" class="header__nav-link header__nav-link--christmas-event">
 								<picture class="header__nav-link-img">
-									<source srcset="./images/header/icon-halloween-event.webp" type="image/webp">
-									<img src="./images/header/icon-halloween-event.png" alt="Halloween">
+									<source srcset="./images/header/icon-christmas-event.webp" type="image/webp">
+									<img src="./images/header/icon-christmas-event.png" alt="Halloween">
 								</picture>
 								<span>Ивенты</span>
 							</a>
@@ -1271,32 +1271,33 @@
                 </div>
             </div>
             <div class="event__tabs-container">
-                <div data-tab="event-drops-rewards" class="event__rewards event__rewards--up-xp">
-                    <div class="event__pass">
-                        <picture class="event__pass-img event__pass-img--free">
-                            <source srcset="./images/event/spring-free-pass.webp ./images/event/spring-free-pass@2x.webp 2x" type="image/webp">
+                <div data-tab="event-drops-rewards">
+                    <div class="event__rewards event__rewards--up-xp">
+                        <div class="event__pass">
+                            <picture class="event__pass-img event__pass-img--free">
+                                <source srcset="./images/event/spring-free-pass.webp ./images/event/spring-free-pass@2x.webp 2x" type="image/webp">
+                                <img 
+                                    src="./images/event/spring-free-pass.jpg" 
+                                    srcset="./images/event/spring-free-pass@2x.jpg 2x"
+                                    alt="Free pass">
+                            </picture>
                             <img 
-                                src="./images/event/spring-free-pass.jpg" 
-                                srcset="./images/event/spring-free-pass@2x.jpg 2x"
-                                alt="Free pass">
-                        </picture>
-                        <img 
-                            src="./images/event/spring-separator.svg"
-                            class="event__pass-separator"  
-                            alt="" 
-                            aria-hidden="true">
-                        <picture class="event__pass-img event__pass-img--premium">
-                            <source srcset="./images/event/spring-premium-pass.webp ./images/event/spring-premium-pass@2x.webp 2x" type="image/webp">
-                            <img 
-                                src="./images/event/spring-premium-pass.jpg"
-                                srcset="./images/event/spring-premium-pass@2x.jpg 2x"
-                                alt="Premium pass">
-                        </picture>
-                    </div>
-                    <div class="event__rewards-scale">
-                        <div class="event__rewards-scale-wrap js-scroll-container">
-                            <div class="event__rewards-items">
-                                <article class="event__prize event__prize--active ">
+                                src="./images/event/spring-separator.svg"
+                                class="event__pass-separator"  
+                                alt="" 
+                                aria-hidden="true">
+                            <picture class="event__pass-img event__pass-img--premium">
+                                <source srcset="./images/event/spring-premium-pass.webp ./images/event/spring-premium-pass@2x.webp 2x" type="image/webp">
+                                <img 
+                                    src="./images/event/spring-premium-pass.jpg"
+                                    srcset="./images/event/spring-premium-pass@2x.jpg 2x"
+                                    alt="Premium pass">
+                            </picture>
+                        </div>
+                        <div class="event__rewards-scale">
+                            <div class="event__rewards-scale-wrap js-scroll-container">
+                                <div class="event__rewards-items">
+                                    <article class="event__prize event__prize--active ">
     <div class="event__prize-xp">
         <span>1000</span>XP
     </div>
@@ -1837,27 +1838,27 @@
     </div>
     
 </article>
-                            </div>
-                            <div class="event__rewards-progress">
-                                <div class="event__rewards-progress-bar">
-                                    <div class="event__rewards-progress-current"></div>
                                 </div>
-                                <div class="event__rewards-points">
-                                    <div class="event__rewards-point event__rewards-point--active">1</div>
-                                    <div class="event__rewards-point event__rewards-point--current">2</div>
-                                    <div class="event__rewards-point">3</div>
-                                    <div class="event__rewards-point">4</div>
-                                    <div class="event__rewards-point">5</div>
-                                    <div class="event__rewards-point">6</div>
-                                    <div class="event__rewards-point">7</div>
-                                    <div class="event__rewards-point">8</div>
-                                    <div class="event__rewards-point">9</div>
-                                    <div class="event__rewards-point">10</div>
+                                <div class="event__rewards-progress">
+                                    <div class="event__rewards-progress-bar">
+                                        <div class="event__rewards-progress-current"></div>
+                                    </div>
+                                    <div class="event__rewards-points">
+                                        <div class="event__rewards-point event__rewards-point--active">1</div>
+                                        <div class="event__rewards-point event__rewards-point--current">2</div>
+                                        <div class="event__rewards-point">3</div>
+                                        <div class="event__rewards-point">4</div>
+                                        <div class="event__rewards-point">5</div>
+                                        <div class="event__rewards-point">6</div>
+                                        <div class="event__rewards-point">7</div>
+                                        <div class="event__rewards-point">8</div>
+                                        <div class="event__rewards-point">9</div>
+                                        <div class="event__rewards-point">10</div>
+                                    </div>
                                 </div>
-                            </div>
-                            <div class="event__rewards-items">
-                                
-                                    <article class="event__prize event__prize--active ">
+                                <div class="event__rewards-items">
+                                    
+                                        <article class="event__prize event__prize--active ">
     <div class="event__prize-xp">
         <span>1000</span>XP
     </div>
@@ -2395,11 +2396,12 @@
     </div>
     
 </article>
-                                
-                                
+                                    
+                                    
+                                </div>
                             </div>
-                        </div>
-                    </div>   
+                        </div>   
+                    </div>
                 </div>
                 <div data-tab="event-drops-missions" class="event__missions">
                     <div class="event__missions-list">
