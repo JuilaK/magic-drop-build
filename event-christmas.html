@@ -1179,6 +1179,15 @@
                 animation="animation">
             </spine-skeleton>
             <spine-overlay overlay-id="banner"></spine-overlay>
+            <spine-skeleton
+                class="event__bg-spine-skel"
+                overlay-id="leaders"
+                atlas="./spine/christmas-leaders/magic_christmas_2.atlas"
+                skeleton="./spine/christmas-leaders/magic_christmas.json"
+                fit="cover"
+                animation="animation">
+            </spine-skeleton>
+            <spine-overlay overlay-id="leaders" class="leaders"></spine-overlay>
         </div>
     </div>
     <div class="container-lg">
@@ -1272,9 +1281,14 @@
                         class="js-tab">
                     <label for="event-drops-redeem">Redeem</label>
                 </div>
-                <a href="./event-christmas-leaders.html" class="event__tab-leaders tab">
-                    <span>Таблица лидеров</span>
-                </a>
+                <div class="event__tab-leaders tab">
+                    <input 
+                        type="radio" 
+                        name="event-drops" 
+                        id="event-drops-leaders"
+                        class="js-tab">
+                    <label for="event-drops-leaders">Таблица лидеров</label>
+                </div>
             </div>
             <div class="event__tabs-container">
                 <div data-tab="event-drops-rewards">
@@ -2406,8 +2420,14 @@
                                         <div class="event__toy-progress"></div>
                                     </div>
                                     <button type="button" class="event__toy-banner">
-                                        <p class="event__toy-banner-text">Собери все еловые игрушки</p>
-                                        <p class="event__toy-banner-text">И получи главный приз:</p>
+                                        <p class="event__toy-banner-text">Собери все секретные игрушки и получи главный приз — кейс стоимостью от 
+                                            <span>  
+                                                <span>20 000</span>
+                                                <svg aria-hidden="true">
+                                                    <use xlink:href="images/sprite.svg#coin-rub"></use>
+                                                </svg> 
+                                            </span>
+                                            в новогоднюю ночь!</p>
                                         <div class="event__toy-banner-btn">
                                             Открыть за <span>29.999</span>
                                         </div>
@@ -2494,7 +2514,14 @@
                                         <div class="event__toy-progress"></div>
                                     </div>
                                     <button type="button" class="event__toy-banner">
-                                        <span class="sr-only">Открыть за <span>29.999</span></span>
+                                        <p class="event__toy-banner-text">Получи кейс от
+                                            <span>  
+                                                <span>20 000</span>
+                                                <svg aria-hidden="true">
+                                                    <use xlink:href="images/sprite.svg#coin-rub"></use>
+                                                </svg> 
+                                            </span>
+                                        </p>
                                     </button>
                                 </div>
                                 <div class="event__tree">
@@ -2557,77 +2584,435 @@
                     
                     
                 </div>
+                <div data-tab="event-drops-leaders" class="event__leaders">
+                    <div class="event__leaders-header">
+                        <img src="./images/event/crown.svg" alt="" aria-hidden="true" width="34" height="34">
+                        <p class="event__leaders-desc">Самые лучшие и активные игроки получат дополнительные уникальные призы по завершению ивента</p>
+                    </div>
+                    <div class="event__leaders-table">
+                        <div class="event-leader  event-leader--gold">
+    <div class="event-leader__left-part">
+        <span class="event-leader__numb">1</span>
+        
+        <div class="event-leader__empty-user"><span>?</span></div>
+        
+    </div>
+    <div class="event-leader__skin">
+        <div class="event-leader__img-wrap">
+            <img 
+                class="event-leader__img-bg"
+                src="./images/skins/bg-skin-covert.png" 
+                srcset="./images/skins/bg-skin-covert@2x.png 2x"
+                alt="" aria-hidden="true">
+            <img 
+                class="event-leader__img"
+                src="https://community.akamai.steamstatic.com/economy/image/-9a81dlWLwJ2UUGcVs_nsVtzdOEdtWwKGZZLQHTxDZ7I56KU0Zwwo4NUX4oFJZEHLbXH5ApeO4YmlhxYQknCRvCo04DEVlxkKgpot6-iFABz7PLddgJR9diJmYWKk8j4OrzZgiUHsMEj07zDod332wfk_EJkMGqidYHAdQE9Zw6F8gW3k-vpg8S57cnM1zI97WffW7KT/100fx100f" 
+                srcset="https://community.akamai.steamstatic.com/economy/image/-9a81dlWLwJ2UUGcVs_nsVtzdOEdtWwKGZZLQHTxDZ7I56KU0Zwwo4NUX4oFJZEHLbXH5ApeO4YmlhxYQknCRvCo04DEVlxkKgpot6-iFABz7PLddgJR9diJmYWKk8j4OrzZgiUHsMEj07zDod332wfk_EJkMGqidYHAdQE9Zw6F8gW3k-vpg8S57cnM1zI97WffW7KT/200fx200f 2x"
+                alt="Asiimov P90">
+        </div>
+        <div class="event-leader__skin-info">
+            <span class="event-leader__skin-title">Asiimov</span>
+            <span class="event-leader__skin-subtitle">P90</span>
+            <span class="event-leader__skin-price">
+                <svg aria-hidden="true">
+                    <use xlink:href="images/sprite.svg#coin-rub-yellow"></use>
+                </svg>
+                <span>100 000.24</span>
+            </span>
+        </div>
+    </div>
+</div><div class="event-leader  event-leader--silver">
+    <div class="event-leader__left-part">
+        <span class="event-leader__numb">2</span>
+        <a href=".#" class="event-leader__user">
+            <div class="event-leader__user-avatar">
+                <div class="event-leader__user-avatar-wrap">
+                    <picture>
+                        <source srcset="./images/avatar-2.webp" type="image/webp">
+                        <img src="./images/avatar-2.jpg" alt="MagicDropAdmin">
+                    </picture>
+                </div>
+            </div>
+            <div>
+                <span class="event-leader__name">MagicDropAdmin</span>
+                <div class="event-leader__xp">
+                    <span>2500</span>XP
+                </div>
+            </div>
+        </a>
+        
+        <div class="event-leader__xp">
+            <span>2500</span>XP
+        </div>
+    </div>
+    <div class="event-leader__skin">
+        <div class="event-leader__img-wrap">
+            <img 
+                class="event-leader__img-bg"
+                src="./images/skins/bg-skin-gloves.png" 
+                srcset="./images/skins/bg-skin-gloves@2x.png 2x"
+                alt="" aria-hidden="true">
+            <img 
+                class="event-leader__img"
+                src="https://community.akamai.steamstatic.com/economy/image/-9a81dlWLwJ2UUGcVs_nsVtzdOEdtWwKGZZLQHTxDZ7I56KU0Zwwo4NUX4oFJZEHLbXH5ApeO4YmlhxYQknCRvCo04DAQ1h3LAVbv6mxFABs3OXNYgJR_Nm1nYGHnuTgDK_YkW5D18pji-fG8LP4jVC9vh5yN2ild4XAJwRraAyF8wLrx-buhMDt7pvLynI16SN25HuPzhewhxhFbfsv26KGW3ZMYA/100fx100f" 
+                srcset="https://community.akamai.steamstatic.com/economy/image/-9a81dlWLwJ2UUGcVs_nsVtzdOEdtWwKGZZLQHTxDZ7I56KU0Zwwo4NUX4oFJZEHLbXH5ApeO4YmlhxYQknCRvCo04DAQ1h3LAVbv6mxFABs3OXNYgJR_Nm1nYGHnuTgDK_YkW5D18pji-fG8LP4jVC9vh5yN2ild4XAJwRraAyF8wLrx-buhMDt7pvLynI16SN25HuPzhewhxhFbfsv26KGW3ZMYA/200fx200f 2x"
+                alt="Asiimov P90">
+        </div>
+        <div class="event-leader__skin-info">
+            <span class="event-leader__skin-title">Asiimov</span>
+            <span class="event-leader__skin-subtitle">P90</span>
+            <span class="event-leader__skin-price">
+                <svg aria-hidden="true">
+                    <use xlink:href="images/sprite.svg#coin-rub-yellow"></use>
+                </svg>
+                <span>100 000.24</span>
+            </span>
+        </div>
+    </div>
+</div><div class="event-leader  event-leader--bronze">
+    <div class="event-leader__left-part">
+        <span class="event-leader__numb">3</span>
+        <a href=".#" class="event-leader__user">
+            <div class="event-leader__user-avatar">
+                <div class="event-leader__user-avatar-wrap">
+                    <picture>
+                        <source srcset="./images/avatar-3.webp" type="image/webp">
+                        <img src="./images/avatar-3.jpg" alt="MagicDropAdmin">
+                    </picture>
+                </div>
+            </div>
+            <div>
+                <span class="event-leader__name">MagicDropAdmin</span>
+                <div class="event-leader__xp">
+                    <span>2500</span>XP
+                </div>
+            </div>
+        </a>
+        
+        <div class="event-leader__xp">
+            <span>2500</span>XP
+        </div>
+    </div>
+    <div class="event-leader__skin">
+        <div class="event-leader__img-wrap">
+            <img 
+                class="event-leader__img-bg"
+                src="./images/skins/bg-skin-rare.png" 
+                srcset="./images/skins/bg-skin-rare@2x.png 2x"
+                alt="" aria-hidden="true">
+            <img 
+                class="event-leader__img"
+                src="https://community.akamai.steamstatic.com/economy/image/-9a81dlWLwJ2UUGcVs_nsVtzdOEdtWwKGZZLQHTxDZ7I56KU0Zwwo4NUX4oFJZEHLbXH5ApeO4YmlhxYQknCRvCo04DAQ1h3LAVbv6mxFABs3OXNYgJR_Nm1nYGHnuTgDK_YkW5D18pji-fG8LP4jVC9vh5yN2ild4XAJwRraAyF8wLrx-buhMDt7pvLynI16SN25HuPzhewhxhFbfsv26KGW3ZMYA/100fx100f" 
+                srcset="https://community.akamai.steamstatic.com/economy/image/-9a81dlWLwJ2UUGcVs_nsVtzdOEdtWwKGZZLQHTxDZ7I56KU0Zwwo4NUX4oFJZEHLbXH5ApeO4YmlhxYQknCRvCo04DAQ1h3LAVbv6mxFABs3OXNYgJR_Nm1nYGHnuTgDK_YkW5D18pji-fG8LP4jVC9vh5yN2ild4XAJwRraAyF8wLrx-buhMDt7pvLynI16SN25HuPzhewhxhFbfsv26KGW3ZMYA/200fx200f 2x"
+                alt="Tiger Strike Specialist 100000">
+        </div>
+        <div class="event-leader__skin-info">
+            <span class="event-leader__skin-title">Tiger Strike</span>
+            <span class="event-leader__skin-subtitle">Specialist 100000</span>
+            <span class="event-leader__skin-price">
+                <svg aria-hidden="true">
+                    <use xlink:href="images/sprite.svg#coin-rub-yellow"></use>
+                </svg>
+                <span>100.24</span>
+            </span>
+        </div>
+    </div>
+</div><div class="event-leader  ">
+    <div class="event-leader__left-part">
+        <span class="event-leader__numb">4</span>
+        <a href=".#" class="event-leader__user">
+            <div class="event-leader__user-avatar">
+                <div class="event-leader__user-avatar-wrap">
+                    <picture>
+                        <source srcset="./images/avatar-4.webp" type="image/webp">
+                        <img src="./images/avatar-4.jpg" alt="MagicDropAdmin">
+                    </picture>
+                </div>
+            </div>
+            <div>
+                <span class="event-leader__name">MagicDropAdmin</span>
+                <div class="event-leader__xp">
+                    <span>2500</span>XP
+                </div>
+            </div>
+        </a>
+        
+        <div class="event-leader__xp">
+            <span>2500</span>XP
+        </div>
+    </div>
+    <div class="event-leader__skin">
+        <div class="event-leader__img-wrap">
+            <img 
+                class="event-leader__img-bg"
+                src="./images/skins/bg-skin-uncommon.png" 
+                srcset="./images/skins/bg-skin-uncommon@2x.png 2x"
+                alt="" aria-hidden="true">
+            <img 
+                class="event-leader__img"
+                src="https://community.akamai.steamstatic.com/economy/image/-9a81dlWLwJ2UUGcVs_nsVtzdOEdtWwKGZZLQHTxDZ7I56KU0Zwwo4NUX4oFJZEHLbXH5ApeO4YmlhxYQknCRvCo04DEVlxkKgpoo7e1f1JfwPz3cjxQ7dGzmL-HnvD8J_WIzmkJ68B32rDH84r3iwDlqRZkMWj2dtTEdwVoN1_ZqwPrkuu61MK8ot2Xnglxl-Ds/100fx100f" 
+                srcset="https://community.akamai.steamstatic.com/economy/image/-9a81dlWLwJ2UUGcVs_nsVtzdOEdtWwKGZZLQHTxDZ7I56KU0Zwwo4NUX4oFJZEHLbXH5ApeO4YmlhxYQknCRvCo04DEVlxkKgpoo7e1f1JfwPz3cjxQ7dGzmL-HnvD8J_WIzmkJ68B32rDH84r3iwDlqRZkMWj2dtTEdwVoN1_ZqwPrkuu61MK8ot2Xnglxl-Ds/200fx200f 2x"
+                alt="Пиксельный камуфляж «Розовый» Водительские перчатки">
+        </div>
+        <div class="event-leader__skin-info">
+            <span class="event-leader__skin-title">Пиксельный камуфляж «Розовый»</span>
+            <span class="event-leader__skin-subtitle">Водительские перчатки</span>
+            <span class="event-leader__skin-price">
+                <svg aria-hidden="true">
+                    <use xlink:href="images/sprite.svg#coin-rub-yellow"></use>
+                </svg>
+                <span>100 000.24</span>
+            </span>
+        </div>
+    </div>
+</div><div class="event-leader  ">
+    <div class="event-leader__left-part">
+        <span class="event-leader__numb">5</span>
+        <a href=".#" class="event-leader__user">
+            <div class="event-leader__user-avatar">
+                <div class="event-leader__user-avatar-wrap">
+                    <picture>
+                        <source srcset="./images/avatar.webp" type="image/webp">
+                        <img src="./images/avatar.jpg" alt="lok'tar ogar magicdrop-ru">
+                    </picture>
+                </div>
+            </div>
+            <div>
+                <span class="event-leader__name">lok'tar ogar magicdrop-ru</span>
+                <div class="event-leader__xp">
+                    <span>2500</span>XP
+                </div>
+            </div>
+        </a>
+        
+        <div class="event-leader__xp">
+            <span>2500</span>XP
+        </div>
+    </div>
+    <div class="event-leader__skin">
+        <div class="event-leader__img-wrap">
+            <img 
+                class="event-leader__img-bg"
+                src="./images/skins/bg-skin-covert.png" 
+                srcset="./images/skins/bg-skin-covert@2x.png 2x"
+                alt="" aria-hidden="true">
+            <img 
+                class="event-leader__img"
+                src="https://community.akamai.steamstatic.com/economy/image/-9a81dlWLwJ2UUGcVs_nsVtzdOEdtWwKGZZLQHTxDZ7I56KU0Zwwo4NUX4oFJZEHLbXH5ApeO4YmlhxYQknCRvCo04DEVlxkKgpot6-iFABz7PLddgJR9diJmYWKk8j4OrzZgiUHsMEj07zDod332wfk_EJkMGqidYHAdQE9Zw6F8gW3k-vpg8S57cnM1zI97WffW7KT/100fx100f" 
+                srcset="https://community.akamai.steamstatic.com/economy/image/-9a81dlWLwJ2UUGcVs_nsVtzdOEdtWwKGZZLQHTxDZ7I56KU0Zwwo4NUX4oFJZEHLbXH5ApeO4YmlhxYQknCRvCo04DEVlxkKgpot6-iFABz7PLddgJR9diJmYWKk8j4OrzZgiUHsMEj07zDod332wfk_EJkMGqidYHAdQE9Zw6F8gW3k-vpg8S57cnM1zI97WffW7KT/200fx200f 2x"
+                alt="Asiimov P90">
+        </div>
+        <div class="event-leader__skin-info">
+            <span class="event-leader__skin-title">Asiimov</span>
+            <span class="event-leader__skin-subtitle">P90</span>
+            <span class="event-leader__skin-price">
+                <svg aria-hidden="true">
+                    <use xlink:href="images/sprite.svg#coin-rub-yellow"></use>
+                </svg>
+                <span>100 000.24</span>
+            </span>
+        </div>
+    </div>
+</div><div class="event-leader  ">
+    <div class="event-leader__left-part">
+        <span class="event-leader__numb">6</span>
+        <a href=".#" class="event-leader__user">
+            <div class="event-leader__user-avatar">
+                <div class="event-leader__user-avatar-wrap">
+                    <picture>
+                        <source srcset="./images/avatar-2.webp" type="image/webp">
+                        <img src="./images/avatar-2.jpg" alt="MagicDropAdmin">
+                    </picture>
+                </div>
+            </div>
+            <div>
+                <span class="event-leader__name">MagicDropAdmin</span>
+                <div class="event-leader__xp">
+                    <span>2500</span>XP
+                </div>
+            </div>
+        </a>
+        
+        <div class="event-leader__xp">
+            <span>2500</span>XP
+        </div>
+    </div>
+    <div class="event-leader__skin">
+        <div class="event-leader__img-wrap">
+            <img 
+                class="event-leader__img-bg"
+                src="./images/skins/bg-skin-gloves.png" 
+                srcset="./images/skins/bg-skin-gloves@2x.png 2x"
+                alt="" aria-hidden="true">
+            <img 
+                class="event-leader__img"
+                src="https://community.akamai.steamstatic.com/economy/image/-9a81dlWLwJ2UUGcVs_nsVtzdOEdtWwKGZZLQHTxDZ7I56KU0Zwwo4NUX4oFJZEHLbXH5ApeO4YmlhxYQknCRvCo04DAQ1h3LAVbv6mxFABs3OXNYgJR_Nm1nYGHnuTgDK_YkW5D18pji-fG8LP4jVC9vh5yN2ild4XAJwRraAyF8wLrx-buhMDt7pvLynI16SN25HuPzhewhxhFbfsv26KGW3ZMYA/100fx100f" 
+                srcset="https://community.akamai.steamstatic.com/economy/image/-9a81dlWLwJ2UUGcVs_nsVtzdOEdtWwKGZZLQHTxDZ7I56KU0Zwwo4NUX4oFJZEHLbXH5ApeO4YmlhxYQknCRvCo04DAQ1h3LAVbv6mxFABs3OXNYgJR_Nm1nYGHnuTgDK_YkW5D18pji-fG8LP4jVC9vh5yN2ild4XAJwRraAyF8wLrx-buhMDt7pvLynI16SN25HuPzhewhxhFbfsv26KGW3ZMYA/200fx200f 2x"
+                alt="Asiimov P90">
+        </div>
+        <div class="event-leader__skin-info">
+            <span class="event-leader__skin-title">Asiimov</span>
+            <span class="event-leader__skin-subtitle">P90</span>
+            <span class="event-leader__skin-price">
+                <svg aria-hidden="true">
+                    <use xlink:href="images/sprite.svg#coin-rub-yellow"></use>
+                </svg>
+                <span>100 000.24</span>
+            </span>
+        </div>
+    </div>
+</div><div class="event-leader  ">
+    <div class="event-leader__left-part">
+        <span class="event-leader__numb">7</span>
+        <a href=".#" class="event-leader__user">
+            <div class="event-leader__user-avatar">
+                <div class="event-leader__user-avatar-wrap">
+                    <picture>
+                        <source srcset="./images/avatar-3.webp" type="image/webp">
+                        <img src="./images/avatar-3.jpg" alt="MagicDropAdmin">
+                    </picture>
+                </div>
+            </div>
+            <div>
+                <span class="event-leader__name">MagicDropAdmin</span>
+                <div class="event-leader__xp">
+                    <span>2500</span>XP
+                </div>
+            </div>
+        </a>
+        
+        <div class="event-leader__xp">
+            <span>2500</span>XP
+        </div>
+    </div>
+    <div class="event-leader__skin">
+        <div class="event-leader__img-wrap">
+            <img 
+                class="event-leader__img-bg"
+                src="./images/skins/bg-skin-rare.png" 
+                srcset="./images/skins/bg-skin-rare@2x.png 2x"
+                alt="" aria-hidden="true">
+            <img 
+                class="event-leader__img"
+                src="https://community.akamai.steamstatic.com/economy/image/-9a81dlWLwJ2UUGcVs_nsVtzdOEdtWwKGZZLQHTxDZ7I56KU0Zwwo4NUX4oFJZEHLbXH5ApeO4YmlhxYQknCRvCo04DAQ1h3LAVbv6mxFABs3OXNYgJR_Nm1nYGHnuTgDK_YkW5D18pji-fG8LP4jVC9vh5yN2ild4XAJwRraAyF8wLrx-buhMDt7pvLynI16SN25HuPzhewhxhFbfsv26KGW3ZMYA/100fx100f" 
+                srcset="https://community.akamai.steamstatic.com/economy/image/-9a81dlWLwJ2UUGcVs_nsVtzdOEdtWwKGZZLQHTxDZ7I56KU0Zwwo4NUX4oFJZEHLbXH5ApeO4YmlhxYQknCRvCo04DAQ1h3LAVbv6mxFABs3OXNYgJR_Nm1nYGHnuTgDK_YkW5D18pji-fG8LP4jVC9vh5yN2ild4XAJwRraAyF8wLrx-buhMDt7pvLynI16SN25HuPzhewhxhFbfsv26KGW3ZMYA/200fx200f 2x"
+                alt="Tiger Strike Specialist 100000">
+        </div>
+        <div class="event-leader__skin-info">
+            <span class="event-leader__skin-title">Tiger Strike</span>
+            <span class="event-leader__skin-subtitle">Specialist 100000</span>
+            <span class="event-leader__skin-price">
+                <svg aria-hidden="true">
+                    <use xlink:href="images/sprite.svg#coin-rub-yellow"></use>
+                </svg>
+                <span>100.24</span>
+            </span>
+        </div>
+    </div>
+</div><div class="event-leader  ">
+    <div class="event-leader__left-part">
+        <span class="event-leader__numb">8</span>
+        <a href=".#" class="event-leader__user">
+            <div class="event-leader__user-avatar">
+                <div class="event-leader__user-avatar-wrap">
+                    <picture>
+                        <source srcset="./images/avatar-4.webp" type="image/webp">
+                        <img src="./images/avatar-4.jpg" alt="MagicDropAdmin">
+                    </picture>
+                </div>
+            </div>
+            <div>
+                <span class="event-leader__name">MagicDropAdmin</span>
+                <div class="event-leader__xp">
+                    <span>2500</span>XP
+                </div>
+            </div>
+        </a>
+        
+        <div class="event-leader__xp">
+            <span>2500</span>XP
+        </div>
+    </div>
+    <div class="event-leader__skin">
+        <div class="event-leader__img-wrap">
+            <img 
+                class="event-leader__img-bg"
+                src="./images/skins/bg-skin-uncommon.png" 
+                srcset="./images/skins/bg-skin-uncommon@2x.png 2x"
+                alt="" aria-hidden="true">
+            <img 
+                class="event-leader__img"
+                src="https://community.akamai.steamstatic.com/economy/image/-9a81dlWLwJ2UUGcVs_nsVtzdOEdtWwKGZZLQHTxDZ7I56KU0Zwwo4NUX4oFJZEHLbXH5ApeO4YmlhxYQknCRvCo04DEVlxkKgpoo7e1f1JfwPz3cjxQ7dGzmL-HnvD8J_WIzmkJ68B32rDH84r3iwDlqRZkMWj2dtTEdwVoN1_ZqwPrkuu61MK8ot2Xnglxl-Ds/100fx100f" 
+                srcset="https://community.akamai.steamstatic.com/economy/image/-9a81dlWLwJ2UUGcVs_nsVtzdOEdtWwKGZZLQHTxDZ7I56KU0Zwwo4NUX4oFJZEHLbXH5ApeO4YmlhxYQknCRvCo04DEVlxkKgpoo7e1f1JfwPz3cjxQ7dGzmL-HnvD8J_WIzmkJ68B32rDH84r3iwDlqRZkMWj2dtTEdwVoN1_ZqwPrkuu61MK8ot2Xnglxl-Ds/200fx200f 2x"
+                alt="Пиксельный камуфляж «Розовый» Водительские перчатки">
+        </div>
+        <div class="event-leader__skin-info">
+            <span class="event-leader__skin-title">Пиксельный камуфляж «Розовый»</span>
+            <span class="event-leader__skin-subtitle">Водительские перчатки</span>
+            <span class="event-leader__skin-price">
+                <svg aria-hidden="true">
+                    <use xlink:href="images/sprite.svg#coin-rub-yellow"></use>
+                </svg>
+                <span>100 000.24</span>
+            </span>
+        </div>
+    </div>
+</div><div class="event-leader event-leader--current ">
+    <div class="event-leader__left-part">
+        <span class="event-leader__numb">1000</span>
+        <a href=".#" class="event-leader__user">
+            <div class="event-leader__user-avatar">
+                <div class="event-leader__user-avatar-wrap">
+                    <picture>
+                        <source srcset="./images/avatar-4.webp" type="image/webp">
+                        <img src="./images/avatar-4.jpg" alt="MagicDropAdmin">
+                    </picture>
+                </div>
+            </div>
+            <div>
+                <span class="event-leader__name">MagicDropAdmin</span>
+                <div class="event-leader__xp">
+                    <span>2500</span>XP
+                </div>
+            </div>
+        </a>
+        
+        <div class="event-leader__xp">
+            <span>2500</span>XP
+        </div>
+    </div>
+    <div class="event-leader__skin">
+        <div class="event-leader__img-wrap">
+            <img 
+                class="event-leader__img-bg"
+                src="./images/skins/bg-skin-uncommon.png" 
+                srcset="./images/skins/bg-skin-uncommon@2x.png 2x"
+                alt="" aria-hidden="true">
+            <img 
+                class="event-leader__img"
+                src="https://community.akamai.steamstatic.com/economy/image/-9a81dlWLwJ2UUGcVs_nsVtzdOEdtWwKGZZLQHTxDZ7I56KU0Zwwo4NUX4oFJZEHLbXH5ApeO4YmlhxYQknCRvCo04DEVlxkKgpoo7e1f1JfwPz3cjxQ7dGzmL-HnvD8J_WIzmkJ68B32rDH84r3iwDlqRZkMWj2dtTEdwVoN1_ZqwPrkuu61MK8ot2Xnglxl-Ds/100fx100f" 
+                srcset="https://community.akamai.steamstatic.com/economy/image/-9a81dlWLwJ2UUGcVs_nsVtzdOEdtWwKGZZLQHTxDZ7I56KU0Zwwo4NUX4oFJZEHLbXH5ApeO4YmlhxYQknCRvCo04DEVlxkKgpoo7e1f1JfwPz3cjxQ7dGzmL-HnvD8J_WIzmkJ68B32rDH84r3iwDlqRZkMWj2dtTEdwVoN1_ZqwPrkuu61MK8ot2Xnglxl-Ds/200fx200f 2x"
+                alt="Пиксельный камуфляж «Розовый» Водительские перчатки">
+        </div>
+        <div class="event-leader__skin-info">
+            <span class="event-leader__skin-title">Пиксельный камуфляж «Розовый»</span>
+            <span class="event-leader__skin-subtitle">Водительские перчатки</span>
+            <span class="event-leader__skin-price">
+                <svg aria-hidden="true">
+                    <use xlink:href="images/sprite.svg#coin-rub-yellow"></use>
+                </svg>
+                <span>100 000.24</span>
+            </span>
+        </div>
+    </div>
+</div>
+                    </div>
+                    <button type="button" class="event__leaders-btn btn">Загрузить еще...</button>
+                </div>
             </div>
         </div>
     </div>    
     <div class="container-lg">
-        <section class="event__section">
-            <h2 class="sr-only">Розыгрыши</h2>
-            <div class="event__giveaways">
-                <div class="event-giveaway event-giveaway--premium">
-                    <div class="event-giveaway__info">
-                        <h3 class="event-giveaway__title">Розыгрыш</h3>
-                        <p class="event-giveaway__desc">Короткий текст рыба  для описания ивента про магические кейсы</p>
-                        <button type="button" class="event-giveaway__btn btn btn--gr-yellow"><span>Учавствовать</span></button>
-                    </div>
-                    <div class="event-giveaway__skin">
-                        <div class="event-giveaway__skin-img-wrap">
-                            <img 
-                                class="event-giveaway__skin-img-bg"
-                                src="./images/skins/bg-skin-covert.png" 
-                                srcset="./images/skins/bg-skin-covert@2x.png 2x"
-                                alt="" aria-hidden="true">
-                            <img 
-                                class="event-giveaway__skin-img"
-                                src="https://community.akamai.steamstatic.com/economy/image/-9a81dlWLwJ2UUGcVs_nsVtzdOEdtWwKGZZLQHTxDZ7I56KU0Zwwo4NUX4oFJZEHLbXH5ApeO4YmlhxYQknCRvCo04DEVlxkKgpot6-iFABz7PLddgJR9diJmYWKk8j4OrzZgiUHsMEj07zDod332wfk_EJkMGqidYHAdQE9Zw6F8gW3k-vpg8S57cnM1zI97WffW7KT/160fx120f" 
-                                srcset="https://community.akamai.steamstatic.com/economy/image/-9a81dlWLwJ2UUGcVs_nsVtzdOEdtWwKGZZLQHTxDZ7I56KU0Zwwo4NUX4oFJZEHLbXH5ApeO4YmlhxYQknCRvCo04DEVlxkKgpot6-iFABz7PLddgJR9diJmYWKk8j4OrzZgiUHsMEj07zDod332wfk_EJkMGqidYHAdQE9Zw6F8gW3k-vpg8S57cnM1zI97WffW7KT/320fx240f"
-                                alt="Syd Mead AUG">
-                        </div>
-                        <div class="event-giveaway__skin-info">
-                            <span class="event-giveaway__skin-subtitle">AUG</span>
-                            <span class="event-giveaway__skin-title">Syd Mead</span>
-                            <span class="event-giveaway__skin-price">
-                                <svg aria-hidden="true">
-                                    <use xlink:href="images/sprite.svg#coin-rub-yellow"></use>
-                                </svg>
-                                <span>920</span>
-                            </span>
-                        </div>
-                    </div>
-                </div>
-                <div class="event-giveaway">
-                    <div class="event-giveaway__info">
-                        <h3 class="event-giveaway__title">Розыгрыш</h3>
-                        <p class="event-giveaway__desc">Короткий текст рыба  для описания ивента про магические кейсы</p>
-                        <button type="button" class="event-giveaway__btn btn btn--gr-yellow"><span>Учавствовать</span></button>
-                    </div>
-                    <div class="event-giveaway__skin">
-                        <div class="event-giveaway__skin-img-wrap">
-                            <img 
-                                class="event-giveaway__skin-img-bg"
-                                src="./images/skins/bg-skin-covert.png" 
-                                srcset="./images/skins/bg-skin-covert@2x.png 2x"
-                                alt="" aria-hidden="true">
-                            <img 
-                                class="event-giveaway__skin-img"
-                                src="https://community.akamai.steamstatic.com/economy/image/-9a81dlWLwJ2UUGcVs_nsVtzdOEdtWwKGZZLQHTxDZ7I56KU0Zwwo4NUX4oFJZEHLbXH5ApeO4YmlhxYQknCRvCo04DEVlxkKgpot6-iFABz7PLddgJR9diJmYWKk8j4OrzZgiUHsMEj07zDod332wfk_EJkMGqidYHAdQE9Zw6F8gW3k-vpg8S57cnM1zI97WffW7KT/160fx120f" 
-                                srcset="https://community.akamai.steamstatic.com/economy/image/-9a81dlWLwJ2UUGcVs_nsVtzdOEdtWwKGZZLQHTxDZ7I56KU0Zwwo4NUX4oFJZEHLbXH5ApeO4YmlhxYQknCRvCo04DEVlxkKgpot6-iFABz7PLddgJR9diJmYWKk8j4OrzZgiUHsMEj07zDod332wfk_EJkMGqidYHAdQE9Zw6F8gW3k-vpg8S57cnM1zI97WffW7KT/320fx240f"
-                                alt="Syd Mead AUG">
-                        </div>
-                        <div class="event-giveaway__skin-info">
-                            <span class="event-giveaway__skin-subtitle">AUG</span>
-                            <span class="event-giveaway__skin-title">Syd Mead</span>
-                            <span class="event-giveaway__skin-price">
-                                <svg aria-hidden="true">
-                                    <use xlink:href="images/sprite.svg#coin-rub-yellow"></use>
-                                </svg>
-                                <span>920</span>
-                            </span>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </section>
         <section class="event__section">
             <h2 class="event__section-title">
                 <img src="./images/event/question.svg" alt="" aria-hidden="true">
