@@ -3461,6 +3461,52 @@ td.table__chance > span {
   }
 }
 
+.new-year .header__top {
+  position: relative;
+}
+.new-year .header__top::before, .new-year .header__top::after {
+  position: absolute;
+  top: 0;
+  content: "";
+  display: block;
+  pointer-events: none;
+  z-index: 1;
+}
+.new-year .header__top::before {
+  left: 0;
+  width: 16.7rem;
+  aspect-ratio: 1.43;
+  background: left top/contain no-repeat -webkit-image-set(url("../images/header/new-year-branch-1.webp") type("image/webp"), url("../images/header/new-year-branch-1.png") type("image/png"));
+  background: left top/contain no-repeat image-set(url("../images/header/new-year-branch-1.webp") type("image/webp"), url("../images/header/new-year-branch-1.png") type("image/png"));
+}
+@media (max-width: 1024px) {
+  .new-year .header__top::before {
+    width: 12rem;
+  }
+}
+@media (max-width: 768px) {
+  .new-year .header__top::before {
+    width: 9rem;
+  }
+}
+.new-year .header__top::after {
+  right: 0;
+  width: 10.5rem;
+  aspect-ratio: 1.12;
+  background: right top/contain no-repeat -webkit-image-set(url("../images/header/new-year-branch-2.webp") type("image/webp"), url("../images/header/new-year-branch-2.png") type("image/png"));
+  background: right top/contain no-repeat image-set(url("../images/header/new-year-branch-2.webp") type("image/webp"), url("../images/header/new-year-branch-2.png") type("image/png"));
+}
+@media (max-width: 1024px) {
+  .new-year .header__top::after {
+    width: 7.2rem;
+  }
+}
+@media (max-width: 768px) {
+  .new-year .header__top::after {
+    width: 5.6rem;
+  }
+}
+
 .header__top-left {
   display: -webkit-box;
   display: -ms-flexbox;
@@ -3501,6 +3547,10 @@ td.table__chance > span {
   }
 }
 
+.new-year .header__logo-wrap {
+  background: none;
+}
+
 .header__logo {
   width: 12.6rem;
   height: 3.8rem;
@@ -3526,15 +3576,13 @@ td.table__chance > span {
   }
 }
 
-.new-year .header__logo::before {
-  position: absolute;
-  top: -1.2rem;
-  left: 0.8rem;
-  width: 3.6rem;
-  height: 2.8rem;
-  content: "";
-  display: block;
-  background: center/contain no-repeat url("../images/new-year/new-year-hat.png");
+.new-year .header__logo {
+  background-image: url("../images/logos/logo-new-year.png");
+}
+@media (max-width: 768px) {
+  .new-year .header__logo {
+    background-image: url("../images/logos/logo-short-new-year.png");
+  }
 }
 
 @media (max-width: 1024px) {
@@ -5465,6 +5513,20 @@ span.header__volume-value {
         -ms-transform: translateX(65%);
             transform: translateX(65%);
   }
+}
+
+.new-year .footer__container::after, .new-year .footer__container::before {
+  height: 79.8rem;
+}
+.new-year .footer__container::before {
+  aspect-ratio: 0.76;
+  background-image: -webkit-image-set(url("../images/bg/footer-person-1-new-year-bg.webp") type("image/webp"), url("../images/bg/footer-person-1-new-year-bg.png") type("image/png"));
+  background-image: image-set(url("../images/bg/footer-person-1-new-year-bg.webp") type("image/webp"), url("../images/bg/footer-person-1-new-year-bg.png") type("image/png"));
+}
+.new-year .footer__container::after {
+  aspect-ratio: 0.75;
+  background-image: -webkit-image-set(url("../images/bg/footer-person-2-new-year-bg.webp") type("image/webp"), url("../images/bg/footer-person-2-new-year-bg.png") type("image/png"));
+  background-image: image-set(url("../images/bg/footer-person-2-new-year-bg.webp") type("image/webp"), url("../images/bg/footer-person-2-new-year-bg.png") type("image/png"));
 }
 
 .footer__statistics {
@@ -8159,33 +8221,6 @@ span.header__volume-value {
   transition: opacity 0.3s ease-out, box-shadow 0.3s ease-out;
   transition: opacity 0.3s ease-out, box-shadow 0.3s ease-out, -webkit-box-shadow 0.3s ease-out;
   z-index: 0;
-}
-
-.new-year .case .case__body::before {
-  position: absolute;
-  top: 0;
-  right: 0;
-  width: 60%;
-  aspect-ratio: 1;
-  content: "";
-  display: block;
-  opacity: 0.5;
-  -webkit-transform: translate(48%, -30%) rotate(20deg);
-      -ms-transform: translate(48%, -30%) rotate(20deg);
-          transform: translate(48%, -30%) rotate(20deg);
-  pointer-events: none;
-}
-.new-year .case:nth-child(4n+1) .case__body:before {
-  background: center/contain no-repeat url("../images/new-year/snowflake-1.png");
-}
-.new-year .case:nth-child(4n+2) .case__body:before {
-  background: center/contain no-repeat url("../images/new-year/snowflake-2.png");
-}
-.new-year .case:nth-child(4n+3) .case__body:before {
-  background: center/contain no-repeat url("../images/new-year/snowflake-3.png");
-}
-.new-year .case:nth-child(4n+4) .case__body:before {
-  background: center/contain no-repeat url("../images/new-year/snowflake-4.png");
 }
 
 .case__badge,
@@ -17590,6 +17625,19 @@ main:has(.profile-header--vip-bg) {
   }
 }
 
+.new-year .trades-hero {
+  background: -webkit-gradient(linear, left top, left bottom, color-stop(90%, rgba(12, 12, 27, 0)), to(#0c0c1b)), -webkit-gradient(linear, left top, right top, from(#0c0c1b), color-stop(59.14%, rgba(12, 12, 27, 0))), -webkit-gradient(linear, left top, right top, color-stop(70%, rgba(12, 12, 27, 0)), to(#0c0c1b)), center top/cover no-repeat image-set(url("../images/bg/bg-trades-hero-new-year.webp") type("image/webp"), url("../images/bg/bg-trades-hero-new-year.jpg") type("image/jpeg"));
+  background: linear-gradient(180deg, rgba(12, 12, 27, 0) 90%, #0c0c1b 100%), linear-gradient(90deg, #0c0c1b 0%, rgba(12, 12, 27, 0) 59.14%), linear-gradient(90deg, rgba(12, 12, 27, 0) 70%, #0c0c1b 100%), center top/cover no-repeat -webkit-image-set(url("../images/bg/bg-trades-hero-new-year.webp") type("image/webp"), url("../images/bg/bg-trades-hero-new-year.jpg") type("image/jpeg"));
+  background: linear-gradient(180deg, rgba(12, 12, 27, 0) 90%, #0c0c1b 100%), linear-gradient(90deg, #0c0c1b 0%, rgba(12, 12, 27, 0) 59.14%), linear-gradient(90deg, rgba(12, 12, 27, 0) 70%, #0c0c1b 100%), center top/cover no-repeat image-set(url("../images/bg/bg-trades-hero-new-year.webp") type("image/webp"), url("../images/bg/bg-trades-hero-new-year.jpg") type("image/jpeg"));
+}
+@media (max-width: 768px) {
+  .new-year .trades-hero {
+    background: -webkit-gradient(linear, left top, left bottom, color-stop(90%, rgba(12, 12, 27, 0)), to(#0c0c1b)), -webkit-gradient(linear, left top, right top, from(#0c0c1b), color-stop(90%, rgba(12, 12, 27, 0))), center top/cover no-repeat image-set(url("../images/bg/bg-trades-hero-new-year.webp") type("image/webp"), url("../images/bg/bg-trades-hero-new-year.jpg") type("image/jpeg"));
+    background: linear-gradient(180deg, rgba(12, 12, 27, 0) 90%, #0c0c1b 100%), linear-gradient(90deg, #0c0c1b 0%, rgba(12, 12, 27, 0) 90%), center top/cover no-repeat -webkit-image-set(url("../images/bg/bg-trades-hero-new-year.webp") type("image/webp"), url("../images/bg/bg-trades-hero-new-year.jpg") type("image/jpeg"));
+    background: linear-gradient(180deg, rgba(12, 12, 27, 0) 90%, #0c0c1b 100%), linear-gradient(90deg, #0c0c1b 0%, rgba(12, 12, 27, 0) 90%), center top/cover no-repeat image-set(url("../images/bg/bg-trades-hero-new-year.webp") type("image/webp"), url("../images/bg/bg-trades-hero-new-year.jpg") type("image/jpeg"));
+  }
+}
+
 .trades-hero__title {
   font-size: 5.4rem;
   font-weight: 900;
@@ -23236,6 +23284,18 @@ main:has(.profile-header--vip-bg) {
   }
 }
 
+main:has(.top-players--christmas) {
+  margin-top: -6.4rem;
+  padding-top: 6.4rem;
+  background: center top/100% no-repeat url("../images/top-players/christmas-bg.jpg");
+  overflow-x: clip;
+}
+@media (max-width: 1280px) {
+  main:has(.top-players--christmas) {
+    background: none;
+  }
+}
+
 .top-players {
   padding-top: 1.2rem;
 }
@@ -23269,6 +23329,51 @@ main:has(.profile-header--vip-bg) {
   right: -1%;
   width: 22%;
 }
+.top-players--christmas .top-players__title {
+  background: -webkit-gradient(linear, left top, left bottom, from(#7985AC), to(#414861));
+  background: linear-gradient(180deg, #7985AC 0%, #414861 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+@media (max-width: 1280px) {
+  .top-players--christmas .top-players__title {
+    background: none;
+    -webkit-text-fill-color: initial;
+    color: #8484a7;
+  }
+}
+.top-players--christmas .top-players__characters {
+  margin-bottom: -29%;
+  margin-top: -15%;
+}
+.top-players--christmas .top-players__characters::before {
+  content: none;
+}
+.top-players--christmas .top-players__characters picture:first-child {
+  bottom: 0;
+  width: 24%;
+  -webkit-transform: translateX(-11%);
+      -ms-transform: translateX(-11%);
+          transform: translateX(-11%);
+}
+.top-players--christmas .top-players__characters picture:nth-child(2) {
+  left: 30%;
+  width: 22%;
+}
+.top-players--christmas .top-players__characters picture:nth-child(3) {
+  width: 31%;
+}
+.top-players--christmas .top-players__characters picture:nth-child(4) {
+  right: 30%;
+  width: 26%;
+}
+.top-players--christmas .top-players__characters picture:last-child {
+  bottom: 0;
+  width: 27%;
+  -webkit-transform: translateX(5%);
+      -ms-transform: translateX(5%);
+          transform: translateX(5%);
+}
 
 .top-players__title {
   display: -webkit-box;
@@ -23290,7 +23395,7 @@ main:has(.profile-header--vip-bg) {
   text-align: center;
   text-transform: uppercase;
   white-space: nowrap;
-  z-index: -1;
+  z-index: 0;
 }
 @media (max-width: 1280px) {
   .top-players__title {
@@ -23356,6 +23461,7 @@ main:has(.profile-header--vip-bg) {
   display: block;
   background-image: -webkit-gradient(linear, left top, left bottom, color-stop(40%, rgba(12, 12, 27, 0)), to(#0C0C1B));
   background-image: linear-gradient(180deg, rgba(12, 12, 27, 0) 40%, #0C0C1B 100%);
+  z-index: 2;
 }
 .top-players__characters picture {
   display: -webkit-box;
@@ -23368,10 +23474,10 @@ main:has(.profile-header--vip-bg) {
 .top-players__characters picture:nth-child(3) {
   position: relative;
   width: 34%;
+  z-index: 2;
 }
 .top-players__characters picture:not(:nth-child(3)) {
   position: absolute;
-  z-index: 0;
 }
 .top-players__characters picture:first-child {
   bottom: 1.6rem;
@@ -23381,6 +23487,7 @@ main:has(.profile-header--vip-bg) {
 .top-players__characters picture:nth-child(2), .top-players__characters picture:nth-child(4) {
   bottom: 0;
   width: 27%;
+  z-index: 1;
 }
 .top-players__characters picture:nth-child(2) {
   left: 29%;
@@ -23398,7 +23505,7 @@ main:has(.profile-header--vip-bg) {
   bottom: 1.6rem;
   right: -2%;
   width: 25.5%;
-  z-index: -1;
+  z-index: 0;
 }
 .top-players__characters img {
   width: 100%;
@@ -23411,6 +23518,7 @@ main:has(.profile-header--vip-bg) {
 }
 
 .top-players__list {
+  position: relative;
   display: -ms-grid;
   display: grid;
   -ms-grid-columns: calc((100% - 6.4rem) / 5) 1.6rem calc((100% - 6.4rem) / 5) 1.6rem calc((100% - 6.4rem) / 5) 1.6rem calc((100% - 6.4rem) / 5) 1.6rem calc((100% - 6.4rem) / 5);
@@ -23423,6 +23531,7 @@ main:has(.profile-header--vip-bg) {
           align-items: flex-end;
   gap: 5.6rem 1.6rem;
   margin-top: 5.6rem;
+  z-index: 2;
 }
 @media (max-width: 1280px) {
   .top-players__list {
@@ -42226,6 +42335,17 @@ span.giveaway__param-count-current {
 .giveaways-hero .container-sm {
   padding-left: 0;
   padding-right: 0;
+}
+
+.new-year .giveaways-hero {
+  background: linear-gradient(114.63deg, rgba(12, 12, 27, 0.02) 62.17%, #0c0c1b 90.34%), linear-gradient(284.52deg, rgba(12, 12, 27, 0) 49.67%, rgba(12, 12, 27, 0.76) 69.29%, #0c0c1b 88.91%), linear-gradient(180deg, rgba(12, 12, 27, 0) 69.14%, #0c0c1b 95.39%), linear-gradient(270deg, rgba(12, 12, 27, 0) 84.35%, #0c0c1b 94.3%), linear-gradient(90deg, rgba(12, 12, 27, 0) 87.82%, #0c0c1b 96.47%), center/cover no-repeat -webkit-image-set(url("../images/bg/bg-giveaway-new-year.webp") type("image/webp"), url("../images/bg/bg-giveaway-new-year.jpg") type("image/jpeg"));
+  background: linear-gradient(114.63deg, rgba(12, 12, 27, 0.02) 62.17%, #0c0c1b 90.34%), linear-gradient(284.52deg, rgba(12, 12, 27, 0) 49.67%, rgba(12, 12, 27, 0.76) 69.29%, #0c0c1b 88.91%), linear-gradient(180deg, rgba(12, 12, 27, 0) 69.14%, #0c0c1b 95.39%), linear-gradient(270deg, rgba(12, 12, 27, 0) 84.35%, #0c0c1b 94.3%), linear-gradient(90deg, rgba(12, 12, 27, 0) 87.82%, #0c0c1b 96.47%), center/cover no-repeat image-set(url("../images/bg/bg-giveaway-new-year.webp") type("image/webp"), url("../images/bg/bg-giveaway-new-year.jpg") type("image/jpeg"));
+}
+@media (max-width: 768px) {
+  .new-year .giveaways-hero {
+    background: linear-gradient(114.63deg, rgba(12, 12, 27, 0.02) 62.17%, #0c0c1b 90.34%), linear-gradient(284.52deg, rgba(12, 12, 27, 0) 49.67%, rgba(12, 12, 27, 0.76) 69.29%, #0c0c1b 88.91%), linear-gradient(180deg, rgba(12, 12, 27, 0) 69.14%, #0c0c1b 95.39%), linear-gradient(270deg, rgba(12, 12, 27, 0) 84.35%, #0c0c1b 94.3%), linear-gradient(90deg, rgba(12, 12, 27, 0) 87.82%, #0c0c1b 96.47%), center top/cover no-repeat -webkit-image-set(url("../images/bg/bg-giveaway-new-year-mobile.webp") type("image/webp"), url("../images/bg/bg-giveaway-new-year-mobile.jpg") type("image/jpeg"));
+    background: linear-gradient(114.63deg, rgba(12, 12, 27, 0.02) 62.17%, #0c0c1b 90.34%), linear-gradient(284.52deg, rgba(12, 12, 27, 0) 49.67%, rgba(12, 12, 27, 0.76) 69.29%, #0c0c1b 88.91%), linear-gradient(180deg, rgba(12, 12, 27, 0) 69.14%, #0c0c1b 95.39%), linear-gradient(270deg, rgba(12, 12, 27, 0) 84.35%, #0c0c1b 94.3%), linear-gradient(90deg, rgba(12, 12, 27, 0) 87.82%, #0c0c1b 96.47%), center top/cover no-repeat image-set(url("../images/bg/bg-giveaway-new-year-mobile.webp") type("image/webp"), url("../images/bg/bg-giveaway-new-year-mobile.jpg") type("image/jpeg"));
+  }
 }
 
 .giveaways-hero__title {
