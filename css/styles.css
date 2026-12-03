@@ -11912,8 +11912,8 @@ span.draw-item__start-price svg {
   }
 }
 .case-container[data-decor-type=decor-new-year] .case-hero__bg-img {
-  background: -webkit-gradient(linear, left top, left bottom, color-stop(80%, rgba(12, 12, 27, 0)), to(rgba(12, 12, 27, 0.5))), center bottom/cover no-repeat url("../images/cases/case-new-year-bg.jpg");
-  background: linear-gradient(180deg, rgba(12, 12, 27, 0) 80%, rgba(12, 12, 27, 0.5) 100%), center bottom/cover no-repeat url("../images/cases/case-new-year-bg.jpg");
+  background: -webkit-gradient(linear, left top, left bottom, color-stop(80%, rgba(12, 12, 27, 0)), to(rgba(12, 12, 27, 0.5))), center/cover no-repeat url("../images/cases/case-new-year-bg.jpg");
+  background: linear-gradient(180deg, rgba(12, 12, 27, 0) 80%, rgba(12, 12, 27, 0.5) 100%), center/cover no-repeat url("../images/cases/case-new-year-bg.jpg");
 }
 .case-container[data-decor-type=decor-dust] .case-hero__bg-img {
   background: -webkit-gradient(linear, left top, left bottom, color-stop(80%, rgba(12, 12, 27, 0)), to(rgba(12, 12, 27, 0.5))), center bottom/cover no-repeat url("../images/cases/case-dust-bg.jpg");
