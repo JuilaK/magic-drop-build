@@ -7845,6 +7845,11 @@ span.header__volume-value {
   background: linear-gradient(180deg, rgba(22, 22, 34, 0.7) 0%, rgba(12, 12, 27, 0.7) 100%) !important;
   border: thin solid #DDC916;
 }
+.cases-list--zoom-img .case__img img {
+  -webkit-transform: translate(-50%, -50%) scale(1.1);
+      -ms-transform: translate(-50%, -50%) scale(1.1);
+          transform: translate(-50%, -50%) scale(1.1);
+}
 
 .cases__item {
   display: -ms-grid;
