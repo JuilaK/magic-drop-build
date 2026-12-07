@@ -1,0 +1,17 @@
+mascot.webp
+size:785,1837
+filter:Linear,Linear
+eye_ball_l
+bounds:298,1807,42,28
+offsets:1,1,44,30
+eye_ball_r
+bounds:2,1806,43,29
+offsets:1,2,45,32
+mascot
+bounds:2,2,781,1833
+pupil_l
+bounds:68,1816,19,19
+offsets:1,1,21,21
+pupil_r
+bounds:47,1816,19,19
+offsets:1,1,21,21

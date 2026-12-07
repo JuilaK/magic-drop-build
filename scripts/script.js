@@ -2,11 +2,34 @@
 
 window.addEventListener('DOMContentLoaded', () => {
     fix100vh();
+    let lastDpr = window.devicePixelRatio;
+
+    const updateRatioSpine = () => {
+        const currentDpr = window.devicePixelRatio;
+
+        if (lastDpr === currentDpr) return;
+
+        lastDpr = currentDpr;
+
+        requestAnimationFrame(() => {
+            document.querySelectorAll('spine-overlay').forEach((overlay) => {
+                if (!overlay.loaded || overlay.disposed) return;
+
+                const width = parseFloat(overlay.canvas.style.width);
+                const height = parseFloat(overlay.canvas.style.height);
+
+                if (!width || !height) return;
+
+                overlay.resize(width, height);
+            });
+        });
+    }
 
     window.addEventListener('resize', () => {
         fix100vh();
         setTooltipPosition();
         toggleTableOverlay();
+        updateRatioSpine();
         if (!!filtersContainer && filtersContainer.classList.contains('cases-filters--open-filters')) {
             filtersContainer.classList.remove('cases-filters--open-filters');
         }
