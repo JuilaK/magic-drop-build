@@ -33,7 +33,7 @@
     <link rel="preload" href="./fonts/Gotham-Black.woff2" as="font" type="font/woff2" crossorigin>
     <link rel="preload" href="./fonts/Gotham-Cond-Black.woff2" as="font" type="font/woff2" crossorigin>    
     <link rel="stylesheet" href="./css/styles.css">
-    
+    <script defer src="./libs/splide/splide.min.js"></script>
     
     
     <script defer src="./scripts/script.js"></script>
@@ -1194,18 +1194,62 @@
         <div class="skins__hero-accessible-list">
             <div>
                 <h2 class="skins__hero-list-title">Доступные состояния</h2>
-                <ul class="skins__hero-states">
-                    <li class="skins__hero-state skins__hero-state--avaliable">FN</li>
-                    <li class="skins__hero-state">MW</li>
-                    <li class="skins__hero-state">FT</li>
-                    <li class="skins__hero-state">WW</li>
-                    <li class="skins__hero-state">BS</li>
-                </ul>
+                <div class="skins__hero-states">
+                    <input 
+                        type="radio" 
+                        name="skin-states" 
+                        id="skin-state-fn"
+                        class="skins__hero-state"
+                        checked>
+                    <label for="skin-state-fn">FN</label>
+                    <input 
+                        type="radio" 
+                        name="skin-states" 
+                        id="skin-state-mw"
+                        class="skins__hero-state">
+                    <label for="skin-state-mw">MW</label>
+                    <input 
+                        type="radio" 
+                        name="skin-states" 
+                        id="skin-state-ft"
+                        class="skins__hero-state">
+                    <label for="skin-state-ft">FT</label>
+                    <input 
+                        type="radio" 
+                        name="skin-states" 
+                        id="skin-state-ww"
+                        class="skins__hero-state">
+                    <label for="skin-state-ww">WW</label>
+                    <input 
+                        type="radio" 
+                        name="skin-states" 
+                        id="skin-state-bs"
+                        class="skins__hero-state">
+                    <label for="skin-state-bs">BS</label>
+                </div>
             </div>
             <div>
                 <h2 class="skins__hero-list-title">Доступные версии</h2>
                 <ul class="skins__hero-versions">
-                    <li class="skins__hero-version">Обычная</li>
+                    <input 
+                        type="radio" 
+                        name="skin-version" 
+                        id="skin-version-common"
+                        class="skins__hero-version"
+                        checked>
+                    <label for="skin-version-common">Обычная</label>
+                    <input 
+                        type="radio" 
+                        name="skin-version" 
+                        id="skin-version-stat-track"
+                        class="skins__hero-version skins__hero-version--stat-track">
+                    <label for="skin-version-stat-track">StatTrak™</label>
+                    <input 
+                        type="radio" 
+                        name="skin-version" 
+                        id="skin-version-souvenir"
+                        class="skins__hero-version skins__hero-version--souvenir">
+                    <label for="skin-version-souvenir">Souvenir</label>
                 </ul>
             </div>
         </div>
@@ -1288,96 +1332,167 @@
         </div>
     </div>
 </section>
-    <section class="skins__section">
+    <section class="skins__cases skins__section">
     <div class="container">
         <h2 class="skins__section-title">Похожие скины M4A1-S</h2>
         <p class="skins__section-desc">Другие предметы для M4A1-S с редкостью «Армейское качество»</p>
-        <div class="skins__cases-list">
-            <a href="#" class="skins__case">
-                <img 
-                    src="./images/cases/case-17.webp" 
-                    class="skins__case-image" 
-                    width="257" 
-                    height="257" 
-                    alt="Кровавый тигр">
-                <div class="skins__case-content">
-                    <h3 class="skins__case-title">Кровавый тигр</h3>
-                    <div class="skins__case-price">
-                        <svg aria-hidden="true">
-                            <use xlink:href="images/sprite.svg#coin-usd"></use>
-                        </svg>
-                        <span>470</span>
-                    </div>
-                </div>
-            </a>
-            <a href="#" class="skins__case">
-                <img 
-                    src="./images/cases/case-18.webp" 
-                    class="skins__case-image" 
-                    width="257" 
-                    height="257" 
-                    alt="Кровавый тигр">
-                <div class="skins__case-content">
-                    <h3 class="skins__case-title">Кровавый тигр</h3>
-                    <div class="skins__case-price">
-                        <svg aria-hidden="true">
-                            <use xlink:href="images/sprite.svg#coin-usd"></use>
-                        </svg>
-                        <span>470</span>
-                    </div>
-                </div>
-            </a>
-            <a href="#" class="skins__case">
-                <img 
-                    src="./images/cases/case-19.webp" 
-                    class="skins__case-image" 
-                    width="257" 
-                    height="257" 
-                    alt="Кровавый тигр">
-                <div class="skins__case-content">
-                    <h3 class="skins__case-title">Кровавый тигр</h3>
-                    <div class="skins__case-price">
-                        <svg aria-hidden="true">
-                            <use xlink:href="images/sprite.svg#coin-usd"></use>
-                        </svg>
-                        <span>470</span>
-                    </div>
-                </div>
-            </a>
-            <a href="#" class="skins__case">
-                <img 
-                    src="./images/cases/case-20.webp" 
-                    class="skins__case-image" 
-                    width="257" 
-                    height="257" 
-                    alt="Кровавый тигр">
-                <div class="skins__case-content">
-                    <h3 class="skins__case-title">Кровавый тигр</h3>
-                    <div class="skins__case-price">
-                        <svg aria-hidden="true">
-                            <use xlink:href="images/sprite.svg#coin-usd"></use>
-                        </svg>
-                        <span>470</span>
-                    </div>
-                </div>
-            </a>
-            <a href="#" class="skins__case">
-                <img 
-                    src="./images/cases/case-21.webp" 
-                    class="skins__case-image" 
-                    width="257" 
-                    height="257" 
-                    alt="Кровавый тигр">
-                <div class="skins__case-content">
-                    <h3 class="skins__case-title">Кровавый тигр</h3>
-                    <div class="skins__case-price">
-                        <svg aria-hidden="true">
-                            <use xlink:href="images/sprite.svg#coin-usd"></use>
-                        </svg>
-                        <span>470</span>
-                    </div>
-                </div>
-            </a>
+        <div class="skins__cases-slider splide">
+            <div class="splide__track">
+                <ul class="splide__list">
+                    <li class="splide__slide">
+                        <a href="#" class="skins__case">
+                            <img 
+                                src="./images/cases/case-17.webp" 
+                                class="skins__case-image" 
+                                width="257" 
+                                height="257" 
+                                alt="Кровавый тигр">
+                            <div class="skins__case-content">
+                                <h3 class="skins__case-title">Кровавый тигр</h3>
+                                <div class="skins__case-price">
+                                    <svg aria-hidden="true">
+                                        <use xlink:href="images/sprite.svg#coin-usd"></use>
+                                    </svg>
+                                    <span>470</span>
+                                </div>
+                            </div>
+                        </a>
+                    </li>
+                    <li class="splide__slide">
+                        <a href="#" class="skins__case">
+                            <img 
+                                src="./images/cases/case-18.webp" 
+                                class="skins__case-image" 
+                                width="257" 
+                                height="257" 
+                                alt="Кровавый тигр">
+                            <div class="skins__case-content">
+                                <h3 class="skins__case-title">Кровавый тигр</h3>
+                                <div class="skins__case-price">
+                                    <svg aria-hidden="true">
+                                        <use xlink:href="images/sprite.svg#coin-usd"></use>
+                                    </svg>
+                                    <span>470</span>
+                                </div>
+                            </div>
+                        </a>
+                    </li>
+                    <li class="splide__slide">
+                        <a href="#" class="skins__case">
+                            <img 
+                                src="./images/cases/case-19.webp" 
+                                class="skins__case-image" 
+                                width="257" 
+                                height="257" 
+                                alt="Кровавый тигр">
+                            <div class="skins__case-content">
+                                <h3 class="skins__case-title">Кровавый тигр</h3>
+                                <div class="skins__case-price">
+                                    <svg aria-hidden="true">
+                                        <use xlink:href="images/sprite.svg#coin-usd"></use>
+                                    </svg>
+                                    <span>470</span>
+                                </div>
+                            </div>
+                        </a>
+                    </li>
+                    <li class="splide__slide">
+                        <a href="#" class="skins__case">
+                            <img 
+                                src="./images/cases/case-20.webp" 
+                                class="skins__case-image" 
+                                width="257" 
+                                height="257" 
+                                alt="Кровавый тигр">
+                            <div class="skins__case-content">
+                                <h3 class="skins__case-title">Кровавый тигр</h3>
+                                <div class="skins__case-price">
+                                    <svg aria-hidden="true">
+                                        <use xlink:href="images/sprite.svg#coin-usd"></use>
+                                    </svg>
+                                    <span>470</span>
+                                </div>
+                            </div>
+                        </a>
+                    </li>
+                    <li class="splide__slide">
+                        <a href="#" class="skins__case">
+                            <img 
+                                src="./images/cases/case-21.webp" 
+                                class="skins__case-image" 
+                                width="257" 
+                                height="257" 
+                                alt="Кровавый тигр">
+                            <div class="skins__case-content">
+                                <h3 class="skins__case-title">Кровавый тигр</h3>
+                                <div class="skins__case-price">
+                                    <svg aria-hidden="true">
+                                        <use xlink:href="images/sprite.svg#coin-usd"></use>
+                                    </svg>
+                                    <span>470</span>
+                                </div>
+                            </div>
+                        </a>
+                    </li>
+                    <li class="splide__slide">
+                        <a href="#" class="skins__case">
+                            <img 
+                                src="./images/cases/case-17.webp" 
+                                class="skins__case-image" 
+                                width="257" 
+                                height="257" 
+                                alt="Кровавый тигр">
+                            <div class="skins__case-content">
+                                <h3 class="skins__case-title">Кровавый тигр</h3>
+                                <div class="skins__case-price">
+                                    <svg aria-hidden="true">
+                                        <use xlink:href="images/sprite.svg#coin-usd"></use>
+                                    </svg>
+                                    <span>470</span>
+                                </div>
+                            </div>
+                        </a>
+                    </li>
+                    <li class="splide__slide">
+                        <a href="#" class="skins__case">
+                            <img 
+                                src="./images/cases/case-18.webp" 
+                                class="skins__case-image" 
+                                width="257" 
+                                height="257" 
+                                alt="Кровавый тигр">
+                            <div class="skins__case-content">
+                                <h3 class="skins__case-title">Кровавый тигр</h3>
+                                <div class="skins__case-price">
+                                    <svg aria-hidden="true">
+                                        <use xlink:href="images/sprite.svg#coin-usd"></use>
+                                    </svg>
+                                    <span>470</span>
+                                </div>
+                            </div>
+                        </a>
+                    </li>
+                    <li class="splide__slide">
+                        <a href="#" class="skins__case">
+                            <img 
+                                src="./images/cases/case-19.webp" 
+                                class="skins__case-image" 
+                                width="257" 
+                                height="257" 
+                                alt="Кровавый тигр">
+                            <div class="skins__case-content">
+                                <h3 class="skins__case-title">Кровавый тигр</h3>
+                                <div class="skins__case-price">
+                                    <svg aria-hidden="true">
+                                        <use xlink:href="images/sprite.svg#coin-usd"></use>
+                                    </svg>
+                                    <span>470</span>
+                                </div>
+                            </div>
+                        </a>
+                    </li>
+                </ul>
+            </div>
         </div>
     </div>
 </section>
@@ -1477,6 +1592,21 @@
                 </div>
             </a>
             <a href="#" class="skins__skin skins__skin--gloves">
+                <img 
+                    src="https://community.akamai.steamstatic.com/economy/image/-9a81dlWLwJ2UUGcVs_nsVtzdOEdtWwKGZZLQHTxDZ7I56KU0Zwwo4NUX4oFJZEHLbXH5ApeO4YmlhxYQknCRvCo04DEVlxkKgpot6-iFABz7PLddgJR9diJmYWKk8j4OrzZgiUHsMEj07zDod332wfk_EJkMGqidYHAdQE9Zw6F8gW3k-vpg8S57cnM1zI97WffW7KT/460fx336f" 
+                    class="skins__skin-image" 
+                    width="223" 
+                    height="168" 
+                    alt="Кровавый тигр">
+                <div class="skins__skin-content">
+                    <div>
+                        <span class="skins__skin-subtitle">M4A1-s</span>
+                        <h3 class="skins__skin-title">Кровавый тигр</h3>
+                    </div>
+                    <span class="skins__skin-quality">Тайное качество</span>
+                </div>
+            </a>
+            <a href="#" class="skins__skin skins__skin--covert">
                 <img 
                     src="https://community.akamai.steamstatic.com/economy/image/-9a81dlWLwJ2UUGcVs_nsVtzdOEdtWwKGZZLQHTxDZ7I56KU0Zwwo4NUX4oFJZEHLbXH5ApeO4YmlhxYQknCRvCo04DEVlxkKgpot6-iFABz7PLddgJR9diJmYWKk8j4OrzZgiUHsMEj07zDod332wfk_EJkMGqidYHAdQE9Zw6F8gW3k-vpg8S57cnM1zI97WffW7KT/460fx336f" 
                     class="skins__skin-image" 

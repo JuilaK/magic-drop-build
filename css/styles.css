@@ -52718,24 +52718,49 @@ label.case-decors__item picture {
 }
 
 .skins__hero-state {
+  display: none;
+}
+.skins__hero-state + label {
   padding: 1rem;
   background-image: -webkit-gradient(linear, left top, left bottom, from(#1d1d2d), to(#171724));
   background-image: linear-gradient(180deg, #1d1d2d 0%, #171724 100%);
   border-radius: 0.6rem;
   color: #8484A7;
+  cursor: pointer;
   font-size: 1.4rem;
 }
-.skins__hero-state--avaliable {
+.skins__hero-state:checked + label {
   background: #FFE500;
   color: #0C0C1B;
 }
 
 .skins__hero-version {
+  display: none;
+}
+.skins__hero-version + label {
   padding: 1rem 1.2rem;
   background-color: rgba(42, 42, 65, 0.45);
   border-radius: 0.6rem;
   color: #8484A7;
+  cursor: pointer;
   font-size: 1.4rem;
+}
+.skins__hero-version:checked + label {
+  outline: thin solid #8484A7;
+}
+.skins__hero-version--stat-track + label {
+  background-color: rgba(107, 86, 68, 0.45);
+  color: #F0BD5F;
+}
+.skins__hero-version--stat-track:checked + label {
+  outline-color: #F0BD5F;
+}
+.skins__hero-version--souvenir + label {
+  background-color: rgba(95, 98, 54, 0.45);
+  color: #FFE500;
+}
+.skins__hero-version--souvenir:checked + label {
+  outline-color: #FFE500;
 }
 
 .skins__feature {
@@ -52975,22 +53000,48 @@ label.case-decors__item picture {
   }
 }
 
-.skins__cases-list {
-  display: -webkit-box;
-  display: -ms-flexbox;
-  display: flex;
-  -webkit-column-gap: 1.2rem;
-     -moz-column-gap: 1.2rem;
-          column-gap: 1.2rem;
+.skins__cases .skins__section-title,
+.skins__cases .skins__section-desc {
+  padding-right: 10.4rem;
+}
+
+.skins__cases-slider {
   margin-top: 2.4rem;
+}
+.skins__cases-slider .splide__arrows {
+  position: absolute;
+  right: 0;
+}
+.skins__cases-slider .splide__arrow {
+  top: -2.4rem;
+  -webkit-transform: translateY(-100%);
+      -ms-transform: translateY(-100%);
+          transform: translateY(-100%);
+}
+.skins__cases-slider .splide__arrow--next {
+  margin-left: 0.8rem;
+}
+.skins__cases-slider .splide__arrow > svg {
+  width: 2rem;
+  height: 2rem;
+  -ms-flex-preferred-size: 2rem;
+      flex-basis: 2rem;
+}
+.skins__cases-slider .splide__arrow > svg path {
+  fill: #8484A7;
+}
+.skins__cases-slider .splide__track {
+  overflow: visible;
+}
+.skins__cases-slider .splide__slide {
+  width: 25.6rem;
 }
 
 .skins__case {
+  width: 100%;
+  height: 100%;
+  display: block;
   position: relative;
-  -webkit-box-flex: 0;
-      -ms-flex: 0 0 25.6rem;
-          flex: 0 0 25.6rem;
-  height: 25.9rem;
   background-color: #101021;
   border-radius: 2.4rem;
   overflow: hidden;

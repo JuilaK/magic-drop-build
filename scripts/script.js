@@ -74,6 +74,7 @@ window.addEventListener('DOMContentLoaded', () => {
     const slideDrawItemContainer = document.querySelector('.draw-item__slider');
     const slideGiveawaysItemContainer = document.querySelector('.giveaways-distr__slider');
     const slideHeroBannersContainer = document.querySelector('.hero-banners__slider');
+    const slideSkinsContainer = document.querySelector('.skins__cases-slider');
 
     if (!!slideContainer) {
         const splide = new Splide( '.skins-slider.splide', {
@@ -305,6 +306,20 @@ window.addEventListener('DOMContentLoaded', () => {
         slideGiveawaySkinsContainer.addEventListener('pointercancel', () => {
             isPointerDown = false;
         });
+    }
+
+    if (!!slideSkinsContainer) {
+        const splide = new Splide( '.skins__cases-slider', {
+            pagination: false,
+            paginationKeyboard: true,
+            gap: '1.2rem',
+            height: '25.9rem',
+            autoWidth: true,
+            classes: {
+                arrow : 'btn btn--icon splide__arrow your-class-arrow',
+        }
+        } );
+        splide.mount();
     }
 
     //END Splide slider
