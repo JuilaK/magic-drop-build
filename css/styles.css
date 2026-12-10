@@ -13093,6 +13093,38 @@ span.draw-item__start-price svg {
   opacity: 1;
 }
 
+.btn.case-hero__all-in-btn {
+  width: auto;
+}
+@media (any-hover: hover) {
+  .btn.case-hero__all-in-btn:hover > span {
+    color: #161119;
+  }
+}
+.btn.case-hero__all-in-btn::before {
+  position: absolute;
+  inset: 0;
+  width: auto;
+  height: auto;
+  content: "";
+  display: block;
+  border-radius: 0.8rem;
+  -webkit-box-shadow: none;
+          box-shadow: none;
+  background: linear-gradient(135deg, rgba(255, 255, 255, 0) 0%, rgba(255, 255, 255, 0) 45%, rgba(255, 255, 255, 0.6) 50%, rgba(255, 255, 255, 0) 55%, rgba(255, 255, 255, 0) 100%);
+  background-size: 300% 300%;
+  -webkit-animation: diamondShine 3s ease-in-out infinite;
+          animation: diamondShine 3s ease-in-out infinite;
+  -webkit-mask: none;
+          mask: none;
+  pointer-events: none;
+  z-index: 1;
+}
+.btn.case-hero__all-in-btn > span {
+  color: #161119;
+  font-weight: 700;
+}
+
 .case-hero__balance {
   display: -webkit-box;
   display: -ms-flexbox;
@@ -13176,52 +13208,6 @@ span.draw-item__start-price svg {
 }
 .case-hero__balance-range-input--md::before {
   background: center/contain no-repeat url("../images/sprite.svg#coin-md-grey");
-}
-
-.case-hero__all-in-btn {
-  position: relative;
-  display: -ms-grid;
-  display: grid;
-  height: auto;
-  padding: 0;
-  background: none;
-  border: none;
-  -webkit-box-shadow: none;
-          box-shadow: none;
-  font-size: 0;
-  cursor: pointer;
-}
-.case-hero__all-in-btn::before {
-  position: absolute;
-  inset: 0;
-  content: "";
-  display: block;
-  border-radius: 1.6rem;
-  background: linear-gradient(135deg, rgba(255, 255, 255, 0) 0%, rgba(255, 255, 255, 0) 48%, rgba(255, 255, 255, 0.3) 50%, rgba(255, 255, 255, 0) 52%, rgba(255, 255, 255, 0) 100%);
-  background-size: 300% 300%;
-  -webkit-animation: diamondShine 5s ease-in-out infinite;
-          animation: diamondShine 5s ease-in-out infinite;
-}
-.case-hero__all-in-btn:active::before {
-  content: none;
-}
-.case-hero__all-in-btn:active picture:last-child {
-  opacity: 1;
-  visibility: visible;
-}
-.case-hero__all-in-btn picture {
-  -ms-grid-column: 1;
-  grid-column: 1;
-  -ms-grid-row: 1;
-  grid-row: 1;
-}
-.case-hero__all-in-btn picture img {
-  display: block;
-  height: auto;
-}
-.case-hero__all-in-btn picture:last-child {
-  opacity: 0;
-  visibility: hidden;
 }
 
 .case-hero__btn {
