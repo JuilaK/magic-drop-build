@@ -8688,6 +8688,20 @@ span.header__volume-value {
         flex-basis: 2rem;
   }
 }
+.case__btn picture {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -ms-flex-negative: 0;
+      flex-shrink: 0;
+  margin-left: -0.4rem;
+}
+@media (max-width: 768px) {
+  .case__btn picture img {
+    width: 2.8rem;
+    height: 2.8rem;
+  }
+}
 
 .new-year .case__btn::before {
   -webkit-transform: translateX(-50%);
@@ -13257,6 +13271,13 @@ span.draw-item__start-price svg {
   color: #494968;
   text-decoration-line: line-through;
 }
+.case-hero__btn .case-hero__btn-text picture {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -ms-flex-negative: 0;
+      flex-shrink: 0;
+}
 
 .case-hero__timer-container {
   margin-top: 1.6rem;
@@ -15032,6 +15053,14 @@ span.draw-item__start-price svg {
   -webkit-box-flex: 0;
       -ms-flex: 0 0 auto;
           flex: 0 0 auto;
+}
+.win__item-price picture {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -ms-flex-negative: 0;
+      flex-shrink: 0;
+  margin-left: -0.3rem;
 }
 
 .win__item-buy-btns {
