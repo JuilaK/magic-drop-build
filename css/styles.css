@@ -36289,6 +36289,164 @@ main:has(.top-players--christmas) {
   -webkit-transition: opacity 0.3s ease-out 21.75s, visibility 0s;
   transition: opacity 0.3s ease-out 21.75s, visibility 0s;
 }
+.win-rare--open.win-rare--delight .win-rare__content {
+  -webkit-transition-delay: 9s, 9s;
+          transition-delay: 9s, 9s;
+}
+.win-rare--open.win-rare--delight .win-rare__item:nth-child(1) {
+  -webkit-transition: opacity 0.2s ease-out 9.2s, -webkit-transform 0.2s ease-out 9.2s;
+  transition: opacity 0.2s ease-out 9.2s, -webkit-transform 0.2s ease-out 9.2s;
+  transition: opacity 0.2s ease-out 9.2s, transform 0.2s ease-out 9.2s;
+  transition: opacity 0.2s ease-out 9.2s, transform 0.2s ease-out 9.2s, -webkit-transform 0.2s ease-out 9.2s;
+}
+.win-rare--open.win-rare--delight .win-rare__item:nth-child(1) .win-rare__item-wrapper {
+  -webkit-transform: scale(1) translate3d(0, 0, 0);
+          transform: scale(1) translate3d(0, 0, 0);
+  -webkit-transition: -webkit-transform 0.8s ease-out 9.2s;
+  transition: -webkit-transform 0.8s ease-out 9.2s;
+  transition: transform 0.8s ease-out 9.2s;
+  transition: transform 0.8s ease-out 9.2s, -webkit-transform 0.8s ease-out 9.2s;
+}
+.win-rare--open.win-rare--delight .win-rare__item:nth-child(2) {
+  -webkit-transition: opacity 0.2s ease-out 9.4s, -webkit-transform 0.2s ease-out 9.4s;
+  transition: opacity 0.2s ease-out 9.4s, -webkit-transform 0.2s ease-out 9.4s;
+  transition: opacity 0.2s ease-out 9.4s, transform 0.2s ease-out 9.4s;
+  transition: opacity 0.2s ease-out 9.4s, transform 0.2s ease-out 9.4s, -webkit-transform 0.2s ease-out 9.4s;
+}
+.win-rare--open.win-rare--delight .win-rare__item:nth-child(2) .win-rare__item-wrapper {
+  -webkit-transform: scale(1) translate3d(0, 0, 0);
+          transform: scale(1) translate3d(0, 0, 0);
+  -webkit-transition: -webkit-transform 0.8s ease-out 9.4s;
+  transition: -webkit-transform 0.8s ease-out 9.4s;
+  transition: transform 0.8s ease-out 9.4s;
+  transition: transform 0.8s ease-out 9.4s, -webkit-transform 0.8s ease-out 9.4s;
+}
+.win-rare--open.win-rare--delight .win-rare__item:nth-child(3) {
+  -webkit-transition: opacity 0.2s ease-out 9.6s, -webkit-transform 0.2s ease-out 9.6s;
+  transition: opacity 0.2s ease-out 9.6s, -webkit-transform 0.2s ease-out 9.6s;
+  transition: opacity 0.2s ease-out 9.6s, transform 0.2s ease-out 9.6s;
+  transition: opacity 0.2s ease-out 9.6s, transform 0.2s ease-out 9.6s, -webkit-transform 0.2s ease-out 9.6s;
+}
+.win-rare--open.win-rare--delight .win-rare__item:nth-child(3) .win-rare__item-wrapper {
+  -webkit-transform: scale(1) translate3d(0, 0, 0);
+          transform: scale(1) translate3d(0, 0, 0);
+  -webkit-transition: -webkit-transform 0.8s ease-out 9.6s;
+  transition: -webkit-transform 0.8s ease-out 9.6s;
+  transition: transform 0.8s ease-out 9.6s;
+  transition: transform 0.8s ease-out 9.6s, -webkit-transform 0.8s ease-out 9.6s;
+}
+.win-rare--open.win-rare--delight .win-rare__item:nth-child(4) {
+  -webkit-transition: opacity 0.2s ease-out 9.8s, -webkit-transform 0.2s ease-out 9.8s;
+  transition: opacity 0.2s ease-out 9.8s, -webkit-transform 0.2s ease-out 9.8s;
+  transition: opacity 0.2s ease-out 9.8s, transform 0.2s ease-out 9.8s;
+  transition: opacity 0.2s ease-out 9.8s, transform 0.2s ease-out 9.8s, -webkit-transform 0.2s ease-out 9.8s;
+}
+.win-rare--open.win-rare--delight .win-rare__item:nth-child(4) .win-rare__item-wrapper {
+  -webkit-transform: scale(1) translate3d(0, 0, 0);
+          transform: scale(1) translate3d(0, 0, 0);
+  -webkit-transition: -webkit-transform 0.8s ease-out 9.8s;
+  transition: -webkit-transform 0.8s ease-out 9.8s;
+  transition: transform 0.8s ease-out 9.8s;
+  transition: transform 0.8s ease-out 9.8s, -webkit-transform 0.8s ease-out 9.8s;
+}
+.win-rare--open.win-rare--delight .win-rare__item:nth-child(5) {
+  -webkit-transition: opacity 0.2s ease-out 10s, -webkit-transform 0.2s ease-out 10s;
+  transition: opacity 0.2s ease-out 10s, -webkit-transform 0.2s ease-out 10s;
+  transition: opacity 0.2s ease-out 10s, transform 0.2s ease-out 10s;
+  transition: opacity 0.2s ease-out 10s, transform 0.2s ease-out 10s, -webkit-transform 0.2s ease-out 10s;
+}
+.win-rare--open.win-rare--delight .win-rare__item:nth-child(5) .win-rare__item-wrapper {
+  -webkit-transform: scale(1) translate3d(0, 0, 0);
+          transform: scale(1) translate3d(0, 0, 0);
+  -webkit-transition: -webkit-transform 0.8s ease-out 10s;
+  transition: -webkit-transform 0.8s ease-out 10s;
+  transition: transform 0.8s ease-out 10s;
+  transition: transform 0.8s ease-out 10s, -webkit-transform 0.8s ease-out 10s;
+}
+.win-rare--open.win-rare--delight .win-rare__item:nth-child(6) {
+  -webkit-transition: opacity 0.2s ease-out 10.2s, -webkit-transform 0.2s ease-out 10.2s;
+  transition: opacity 0.2s ease-out 10.2s, -webkit-transform 0.2s ease-out 10.2s;
+  transition: opacity 0.2s ease-out 10.2s, transform 0.2s ease-out 10.2s;
+  transition: opacity 0.2s ease-out 10.2s, transform 0.2s ease-out 10.2s, -webkit-transform 0.2s ease-out 10.2s;
+}
+.win-rare--open.win-rare--delight .win-rare__item:nth-child(6) .win-rare__item-wrapper {
+  -webkit-transform: scale(1) translate3d(0, 0, 0);
+          transform: scale(1) translate3d(0, 0, 0);
+  -webkit-transition: -webkit-transform 0.8s ease-out 10.2s;
+  transition: -webkit-transform 0.8s ease-out 10.2s;
+  transition: transform 0.8s ease-out 10.2s;
+  transition: transform 0.8s ease-out 10.2s, -webkit-transform 0.8s ease-out 10.2s;
+}
+.win-rare--open.win-rare--delight .win-rare__item:nth-child(7) {
+  -webkit-transition: opacity 0.2s ease-out 10.4s, -webkit-transform 0.2s ease-out 10.4s;
+  transition: opacity 0.2s ease-out 10.4s, -webkit-transform 0.2s ease-out 10.4s;
+  transition: opacity 0.2s ease-out 10.4s, transform 0.2s ease-out 10.4s;
+  transition: opacity 0.2s ease-out 10.4s, transform 0.2s ease-out 10.4s, -webkit-transform 0.2s ease-out 10.4s;
+}
+.win-rare--open.win-rare--delight .win-rare__item:nth-child(7) .win-rare__item-wrapper {
+  -webkit-transform: scale(1) translate3d(0, 0, 0);
+          transform: scale(1) translate3d(0, 0, 0);
+  -webkit-transition: -webkit-transform 0.8s ease-out 10.4s;
+  transition: -webkit-transform 0.8s ease-out 10.4s;
+  transition: transform 0.8s ease-out 10.4s;
+  transition: transform 0.8s ease-out 10.4s, -webkit-transform 0.8s ease-out 10.4s;
+}
+.win-rare--open.win-rare--delight .win-rare__item:nth-child(8) {
+  -webkit-transition: opacity 0.2s ease-out 10.6s, -webkit-transform 0.2s ease-out 10.6s;
+  transition: opacity 0.2s ease-out 10.6s, -webkit-transform 0.2s ease-out 10.6s;
+  transition: opacity 0.2s ease-out 10.6s, transform 0.2s ease-out 10.6s;
+  transition: opacity 0.2s ease-out 10.6s, transform 0.2s ease-out 10.6s, -webkit-transform 0.2s ease-out 10.6s;
+}
+.win-rare--open.win-rare--delight .win-rare__item:nth-child(8) .win-rare__item-wrapper {
+  -webkit-transform: scale(1) translate3d(0, 0, 0);
+          transform: scale(1) translate3d(0, 0, 0);
+  -webkit-transition: -webkit-transform 0.8s ease-out 10.6s;
+  transition: -webkit-transform 0.8s ease-out 10.6s;
+  transition: transform 0.8s ease-out 10.6s;
+  transition: transform 0.8s ease-out 10.6s, -webkit-transform 0.8s ease-out 10.6s;
+}
+.win-rare--open.win-rare--delight .win-rare__item:nth-child(9) {
+  -webkit-transition: opacity 0.2s ease-out 10.8s, -webkit-transform 0.2s ease-out 10.8s;
+  transition: opacity 0.2s ease-out 10.8s, -webkit-transform 0.2s ease-out 10.8s;
+  transition: opacity 0.2s ease-out 10.8s, transform 0.2s ease-out 10.8s;
+  transition: opacity 0.2s ease-out 10.8s, transform 0.2s ease-out 10.8s, -webkit-transform 0.2s ease-out 10.8s;
+}
+.win-rare--open.win-rare--delight .win-rare__item:nth-child(9) .win-rare__item-wrapper {
+  -webkit-transform: scale(1) translate3d(0, 0, 0);
+          transform: scale(1) translate3d(0, 0, 0);
+  -webkit-transition: -webkit-transform 0.8s ease-out 10.8s;
+  transition: -webkit-transform 0.8s ease-out 10.8s;
+  transition: transform 0.8s ease-out 10.8s;
+  transition: transform 0.8s ease-out 10.8s, -webkit-transform 0.8s ease-out 10.8s;
+}
+.win-rare--open.win-rare--delight .win-rare__item:nth-child(10) {
+  -webkit-transition: opacity 0.2s ease-out 11s, -webkit-transform 0.2s ease-out 11s;
+  transition: opacity 0.2s ease-out 11s, -webkit-transform 0.2s ease-out 11s;
+  transition: opacity 0.2s ease-out 11s, transform 0.2s ease-out 11s;
+  transition: opacity 0.2s ease-out 11s, transform 0.2s ease-out 11s, -webkit-transform 0.2s ease-out 11s;
+}
+.win-rare--open.win-rare--delight .win-rare__item:nth-child(10) .win-rare__item-wrapper {
+  -webkit-transform: scale(1) translate3d(0, 0, 0);
+          transform: scale(1) translate3d(0, 0, 0);
+  -webkit-transition: -webkit-transform 0.8s ease-out 11s;
+  transition: -webkit-transform 0.8s ease-out 11s;
+  transition: transform 0.8s ease-out 11s;
+  transition: transform 0.8s ease-out 11s, -webkit-transform 0.8s ease-out 11s;
+}
+.win-rare--open.win-rare--delight .win-rare__item:nth-child(11) {
+  -webkit-transition: opacity 0.2s ease-out 11.2s, -webkit-transform 0.2s ease-out 11.2s;
+  transition: opacity 0.2s ease-out 11.2s, -webkit-transform 0.2s ease-out 11.2s;
+  transition: opacity 0.2s ease-out 11.2s, transform 0.2s ease-out 11.2s;
+  transition: opacity 0.2s ease-out 11.2s, transform 0.2s ease-out 11.2s, -webkit-transform 0.2s ease-out 11.2s;
+}
+.win-rare--open.win-rare--delight .win-rare__item:nth-child(11) .win-rare__item-wrapper {
+  -webkit-transform: scale(1) translate3d(0, 0, 0);
+          transform: scale(1) translate3d(0, 0, 0);
+  -webkit-transition: -webkit-transform 0.8s ease-out 11.2s;
+  transition: -webkit-transform 0.8s ease-out 11.2s;
+  transition: transform 0.8s ease-out 11.2s;
+  transition: transform 0.8s ease-out 11.2s, -webkit-transform 0.8s ease-out 11.2s;
+}
 .win-rare--open.win-rare--top-skin .win-rare__content, .win-rare--open.win-rare--birthday .win-rare__content, .win-rare--open.win-rare--school .win-rare__content {
   -webkit-transition-delay: 12s, 12s;
           transition-delay: 12s, 12s;
@@ -37079,6 +37237,164 @@ main:has(.top-players--christmas) {
   transition: transform 0.8s ease-out 17.2s;
   transition: transform 0.8s ease-out 17.2s, -webkit-transform 0.8s ease-out 17.2s;
 }
+.win-rare--open.win-rare--cyber .win-rare__content {
+  -webkit-transition-delay: 17.5s, 17.5s;
+          transition-delay: 17.5s, 17.5s;
+}
+.win-rare--open.win-rare--cyber .win-rare__item:nth-child(1) {
+  -webkit-transition: opacity 0.2s ease-out 17.7s, -webkit-transform 0.2s ease-out 17.7s;
+  transition: opacity 0.2s ease-out 17.7s, -webkit-transform 0.2s ease-out 17.7s;
+  transition: opacity 0.2s ease-out 17.7s, transform 0.2s ease-out 17.7s;
+  transition: opacity 0.2s ease-out 17.7s, transform 0.2s ease-out 17.7s, -webkit-transform 0.2s ease-out 17.7s;
+}
+.win-rare--open.win-rare--cyber .win-rare__item:nth-child(1) .win-rare__item-wrapper {
+  -webkit-transform: scale(1) translate3d(0, 0, 0);
+          transform: scale(1) translate3d(0, 0, 0);
+  -webkit-transition: -webkit-transform 0.8s ease-out 17.7s;
+  transition: -webkit-transform 0.8s ease-out 17.7s;
+  transition: transform 0.8s ease-out 17.7s;
+  transition: transform 0.8s ease-out 17.7s, -webkit-transform 0.8s ease-out 17.7s;
+}
+.win-rare--open.win-rare--cyber .win-rare__item:nth-child(2) {
+  -webkit-transition: opacity 0.2s ease-out 17.9s, -webkit-transform 0.2s ease-out 17.9s;
+  transition: opacity 0.2s ease-out 17.9s, -webkit-transform 0.2s ease-out 17.9s;
+  transition: opacity 0.2s ease-out 17.9s, transform 0.2s ease-out 17.9s;
+  transition: opacity 0.2s ease-out 17.9s, transform 0.2s ease-out 17.9s, -webkit-transform 0.2s ease-out 17.9s;
+}
+.win-rare--open.win-rare--cyber .win-rare__item:nth-child(2) .win-rare__item-wrapper {
+  -webkit-transform: scale(1) translate3d(0, 0, 0);
+          transform: scale(1) translate3d(0, 0, 0);
+  -webkit-transition: -webkit-transform 0.8s ease-out 17.9s;
+  transition: -webkit-transform 0.8s ease-out 17.9s;
+  transition: transform 0.8s ease-out 17.9s;
+  transition: transform 0.8s ease-out 17.9s, -webkit-transform 0.8s ease-out 17.9s;
+}
+.win-rare--open.win-rare--cyber .win-rare__item:nth-child(3) {
+  -webkit-transition: opacity 0.2s ease-out 18.1s, -webkit-transform 0.2s ease-out 18.1s;
+  transition: opacity 0.2s ease-out 18.1s, -webkit-transform 0.2s ease-out 18.1s;
+  transition: opacity 0.2s ease-out 18.1s, transform 0.2s ease-out 18.1s;
+  transition: opacity 0.2s ease-out 18.1s, transform 0.2s ease-out 18.1s, -webkit-transform 0.2s ease-out 18.1s;
+}
+.win-rare--open.win-rare--cyber .win-rare__item:nth-child(3) .win-rare__item-wrapper {
+  -webkit-transform: scale(1) translate3d(0, 0, 0);
+          transform: scale(1) translate3d(0, 0, 0);
+  -webkit-transition: -webkit-transform 0.8s ease-out 18.1s;
+  transition: -webkit-transform 0.8s ease-out 18.1s;
+  transition: transform 0.8s ease-out 18.1s;
+  transition: transform 0.8s ease-out 18.1s, -webkit-transform 0.8s ease-out 18.1s;
+}
+.win-rare--open.win-rare--cyber .win-rare__item:nth-child(4) {
+  -webkit-transition: opacity 0.2s ease-out 18.3s, -webkit-transform 0.2s ease-out 18.3s;
+  transition: opacity 0.2s ease-out 18.3s, -webkit-transform 0.2s ease-out 18.3s;
+  transition: opacity 0.2s ease-out 18.3s, transform 0.2s ease-out 18.3s;
+  transition: opacity 0.2s ease-out 18.3s, transform 0.2s ease-out 18.3s, -webkit-transform 0.2s ease-out 18.3s;
+}
+.win-rare--open.win-rare--cyber .win-rare__item:nth-child(4) .win-rare__item-wrapper {
+  -webkit-transform: scale(1) translate3d(0, 0, 0);
+          transform: scale(1) translate3d(0, 0, 0);
+  -webkit-transition: -webkit-transform 0.8s ease-out 18.3s;
+  transition: -webkit-transform 0.8s ease-out 18.3s;
+  transition: transform 0.8s ease-out 18.3s;
+  transition: transform 0.8s ease-out 18.3s, -webkit-transform 0.8s ease-out 18.3s;
+}
+.win-rare--open.win-rare--cyber .win-rare__item:nth-child(5) {
+  -webkit-transition: opacity 0.2s ease-out 18.5s, -webkit-transform 0.2s ease-out 18.5s;
+  transition: opacity 0.2s ease-out 18.5s, -webkit-transform 0.2s ease-out 18.5s;
+  transition: opacity 0.2s ease-out 18.5s, transform 0.2s ease-out 18.5s;
+  transition: opacity 0.2s ease-out 18.5s, transform 0.2s ease-out 18.5s, -webkit-transform 0.2s ease-out 18.5s;
+}
+.win-rare--open.win-rare--cyber .win-rare__item:nth-child(5) .win-rare__item-wrapper {
+  -webkit-transform: scale(1) translate3d(0, 0, 0);
+          transform: scale(1) translate3d(0, 0, 0);
+  -webkit-transition: -webkit-transform 0.8s ease-out 18.5s;
+  transition: -webkit-transform 0.8s ease-out 18.5s;
+  transition: transform 0.8s ease-out 18.5s;
+  transition: transform 0.8s ease-out 18.5s, -webkit-transform 0.8s ease-out 18.5s;
+}
+.win-rare--open.win-rare--cyber .win-rare__item:nth-child(6) {
+  -webkit-transition: opacity 0.2s ease-out 18.7s, -webkit-transform 0.2s ease-out 18.7s;
+  transition: opacity 0.2s ease-out 18.7s, -webkit-transform 0.2s ease-out 18.7s;
+  transition: opacity 0.2s ease-out 18.7s, transform 0.2s ease-out 18.7s;
+  transition: opacity 0.2s ease-out 18.7s, transform 0.2s ease-out 18.7s, -webkit-transform 0.2s ease-out 18.7s;
+}
+.win-rare--open.win-rare--cyber .win-rare__item:nth-child(6) .win-rare__item-wrapper {
+  -webkit-transform: scale(1) translate3d(0, 0, 0);
+          transform: scale(1) translate3d(0, 0, 0);
+  -webkit-transition: -webkit-transform 0.8s ease-out 18.7s;
+  transition: -webkit-transform 0.8s ease-out 18.7s;
+  transition: transform 0.8s ease-out 18.7s;
+  transition: transform 0.8s ease-out 18.7s, -webkit-transform 0.8s ease-out 18.7s;
+}
+.win-rare--open.win-rare--cyber .win-rare__item:nth-child(7) {
+  -webkit-transition: opacity 0.2s ease-out 18.9s, -webkit-transform 0.2s ease-out 18.9s;
+  transition: opacity 0.2s ease-out 18.9s, -webkit-transform 0.2s ease-out 18.9s;
+  transition: opacity 0.2s ease-out 18.9s, transform 0.2s ease-out 18.9s;
+  transition: opacity 0.2s ease-out 18.9s, transform 0.2s ease-out 18.9s, -webkit-transform 0.2s ease-out 18.9s;
+}
+.win-rare--open.win-rare--cyber .win-rare__item:nth-child(7) .win-rare__item-wrapper {
+  -webkit-transform: scale(1) translate3d(0, 0, 0);
+          transform: scale(1) translate3d(0, 0, 0);
+  -webkit-transition: -webkit-transform 0.8s ease-out 18.9s;
+  transition: -webkit-transform 0.8s ease-out 18.9s;
+  transition: transform 0.8s ease-out 18.9s;
+  transition: transform 0.8s ease-out 18.9s, -webkit-transform 0.8s ease-out 18.9s;
+}
+.win-rare--open.win-rare--cyber .win-rare__item:nth-child(8) {
+  -webkit-transition: opacity 0.2s ease-out 19.1s, -webkit-transform 0.2s ease-out 19.1s;
+  transition: opacity 0.2s ease-out 19.1s, -webkit-transform 0.2s ease-out 19.1s;
+  transition: opacity 0.2s ease-out 19.1s, transform 0.2s ease-out 19.1s;
+  transition: opacity 0.2s ease-out 19.1s, transform 0.2s ease-out 19.1s, -webkit-transform 0.2s ease-out 19.1s;
+}
+.win-rare--open.win-rare--cyber .win-rare__item:nth-child(8) .win-rare__item-wrapper {
+  -webkit-transform: scale(1) translate3d(0, 0, 0);
+          transform: scale(1) translate3d(0, 0, 0);
+  -webkit-transition: -webkit-transform 0.8s ease-out 19.1s;
+  transition: -webkit-transform 0.8s ease-out 19.1s;
+  transition: transform 0.8s ease-out 19.1s;
+  transition: transform 0.8s ease-out 19.1s, -webkit-transform 0.8s ease-out 19.1s;
+}
+.win-rare--open.win-rare--cyber .win-rare__item:nth-child(9) {
+  -webkit-transition: opacity 0.2s ease-out 19.3s, -webkit-transform 0.2s ease-out 19.3s;
+  transition: opacity 0.2s ease-out 19.3s, -webkit-transform 0.2s ease-out 19.3s;
+  transition: opacity 0.2s ease-out 19.3s, transform 0.2s ease-out 19.3s;
+  transition: opacity 0.2s ease-out 19.3s, transform 0.2s ease-out 19.3s, -webkit-transform 0.2s ease-out 19.3s;
+}
+.win-rare--open.win-rare--cyber .win-rare__item:nth-child(9) .win-rare__item-wrapper {
+  -webkit-transform: scale(1) translate3d(0, 0, 0);
+          transform: scale(1) translate3d(0, 0, 0);
+  -webkit-transition: -webkit-transform 0.8s ease-out 19.3s;
+  transition: -webkit-transform 0.8s ease-out 19.3s;
+  transition: transform 0.8s ease-out 19.3s;
+  transition: transform 0.8s ease-out 19.3s, -webkit-transform 0.8s ease-out 19.3s;
+}
+.win-rare--open.win-rare--cyber .win-rare__item:nth-child(10) {
+  -webkit-transition: opacity 0.2s ease-out 19.5s, -webkit-transform 0.2s ease-out 19.5s;
+  transition: opacity 0.2s ease-out 19.5s, -webkit-transform 0.2s ease-out 19.5s;
+  transition: opacity 0.2s ease-out 19.5s, transform 0.2s ease-out 19.5s;
+  transition: opacity 0.2s ease-out 19.5s, transform 0.2s ease-out 19.5s, -webkit-transform 0.2s ease-out 19.5s;
+}
+.win-rare--open.win-rare--cyber .win-rare__item:nth-child(10) .win-rare__item-wrapper {
+  -webkit-transform: scale(1) translate3d(0, 0, 0);
+          transform: scale(1) translate3d(0, 0, 0);
+  -webkit-transition: -webkit-transform 0.8s ease-out 19.5s;
+  transition: -webkit-transform 0.8s ease-out 19.5s;
+  transition: transform 0.8s ease-out 19.5s;
+  transition: transform 0.8s ease-out 19.5s, -webkit-transform 0.8s ease-out 19.5s;
+}
+.win-rare--open.win-rare--cyber .win-rare__item:nth-child(11) {
+  -webkit-transition: opacity 0.2s ease-out 19.7s, -webkit-transform 0.2s ease-out 19.7s;
+  transition: opacity 0.2s ease-out 19.7s, -webkit-transform 0.2s ease-out 19.7s;
+  transition: opacity 0.2s ease-out 19.7s, transform 0.2s ease-out 19.7s;
+  transition: opacity 0.2s ease-out 19.7s, transform 0.2s ease-out 19.7s, -webkit-transform 0.2s ease-out 19.7s;
+}
+.win-rare--open.win-rare--cyber .win-rare__item:nth-child(11) .win-rare__item-wrapper {
+  -webkit-transform: scale(1) translate3d(0, 0, 0);
+          transform: scale(1) translate3d(0, 0, 0);
+  -webkit-transition: -webkit-transform 0.8s ease-out 19.7s;
+  transition: -webkit-transform 0.8s ease-out 19.7s;
+  transition: transform 0.8s ease-out 19.7s;
+  transition: transform 0.8s ease-out 19.7s, -webkit-transform 0.8s ease-out 19.7s;
+}
 .win-rare--open.win-rare--clown .win-rare__content, .win-rare--open.win-rare--valve .win-rare__content {
   -webkit-transition-delay: 25s, 25s;
           transition-delay: 25s, 25s;
@@ -37711,7 +38027,7 @@ main:has(.top-players--christmas) {
   transition: transform 0.8s ease-out 24.2s;
   transition: transform 0.8s ease-out 24.2s, -webkit-transform 0.8s ease-out 24.2s;
 }
-.win-rare--top-skin .win-rare__item--open .win-rare__item-wrapper, .win-rare--premium .win-rare__item--open .win-rare__item-wrapper, .win-rare--birthday .win-rare__item--open .win-rare__item-wrapper, .win-rare--school .win-rare__item--open .win-rare__item-wrapper, .win-rare--universal .win-rare__item--open .win-rare__item-wrapper, .win-rare--vip .win-rare__item--open .win-rare__item-wrapper, .win-rare--clown .win-rare__item--open .win-rare__item-wrapper, .win-rare--halloween .win-rare__item--open .win-rare__item-wrapper, .win-rare--black .win-rare__item--open .win-rare__item-wrapper, .win-rare--color .win-rare__item--open .win-rare__item-wrapper, .win-rare--urus .win-rare__item--open .win-rare__item-wrapper, .win-rare--valve .win-rare__item--open .win-rare__item-wrapper, .win-rare--dust .win-rare__item--open .win-rare__item-wrapper, .win-rare--harward .win-rare__item--open .win-rare__item-wrapper, .win-rare--christmas .win-rare__item--open .win-rare__item-wrapper, .win-rare--new-year .win-rare__item--open .win-rare__item-wrapper {
+.win-rare--top-skin .win-rare__item--open .win-rare__item-wrapper, .win-rare--premium .win-rare__item--open .win-rare__item-wrapper, .win-rare--birthday .win-rare__item--open .win-rare__item-wrapper, .win-rare--school .win-rare__item--open .win-rare__item-wrapper, .win-rare--universal .win-rare__item--open .win-rare__item-wrapper, .win-rare--vip .win-rare__item--open .win-rare__item-wrapper, .win-rare--clown .win-rare__item--open .win-rare__item-wrapper, .win-rare--halloween .win-rare__item--open .win-rare__item-wrapper, .win-rare--black .win-rare__item--open .win-rare__item-wrapper, .win-rare--color .win-rare__item--open .win-rare__item-wrapper, .win-rare--urus .win-rare__item--open .win-rare__item-wrapper, .win-rare--valve .win-rare__item--open .win-rare__item-wrapper, .win-rare--dust .win-rare__item--open .win-rare__item-wrapper, .win-rare--harward .win-rare__item--open .win-rare__item-wrapper, .win-rare--christmas .win-rare__item--open .win-rare__item-wrapper, .win-rare--new-year .win-rare__item--open .win-rare__item-wrapper, .win-rare--cyber .win-rare__item--open .win-rare__item-wrapper, .win-rare--delight .win-rare__item--open .win-rare__item-wrapper {
   -webkit-transform: rotateY(180deg) !important;
           transform: rotateY(180deg) !important;
   -webkit-transition: -webkit-transform 0.3s ease-out !important;
@@ -37719,7 +38035,7 @@ main:has(.top-players--christmas) {
   transition: transform 0.3s ease-out !important;
   transition: transform 0.3s ease-out, -webkit-transform 0.3s ease-out !important;
 }
-.win-rare--top-skin .win-rare__item-wrapper, .win-rare--premium .win-rare__item-wrapper, .win-rare--birthday .win-rare__item-wrapper, .win-rare--school .win-rare__item-wrapper, .win-rare--universal .win-rare__item-wrapper, .win-rare--vip .win-rare__item-wrapper, .win-rare--clown .win-rare__item-wrapper, .win-rare--halloween .win-rare__item-wrapper, .win-rare--black .win-rare__item-wrapper, .win-rare--color .win-rare__item-wrapper, .win-rare--urus .win-rare__item-wrapper, .win-rare--valve .win-rare__item-wrapper, .win-rare--dust .win-rare__item-wrapper, .win-rare--harward .win-rare__item-wrapper, .win-rare--christmas .win-rare__item-wrapper, .win-rare--new-year .win-rare__item-wrapper {
+.win-rare--top-skin .win-rare__item-wrapper, .win-rare--premium .win-rare__item-wrapper, .win-rare--birthday .win-rare__item-wrapper, .win-rare--school .win-rare__item-wrapper, .win-rare--universal .win-rare__item-wrapper, .win-rare--vip .win-rare__item-wrapper, .win-rare--clown .win-rare__item-wrapper, .win-rare--halloween .win-rare__item-wrapper, .win-rare--black .win-rare__item-wrapper, .win-rare--color .win-rare__item-wrapper, .win-rare--urus .win-rare__item-wrapper, .win-rare--valve .win-rare__item-wrapper, .win-rare--dust .win-rare__item-wrapper, .win-rare--harward .win-rare__item-wrapper, .win-rare--christmas .win-rare__item-wrapper, .win-rare--new-year .win-rare__item-wrapper, .win-rare--cyber .win-rare__item-wrapper, .win-rare--delight .win-rare__item-wrapper {
   -webkit-transform: scale(0.6) translate3d(0, 1rem, 0);
           transform: scale(0.6) translate3d(0, 1rem, 0);
 }
