@@ -12053,6 +12053,18 @@ span.draw-item__start-price svg {
   background: -webkit-gradient(linear, left top, left bottom, color-stop(80%, rgba(12, 12, 27, 0)), to(rgba(12, 12, 27, 0.5))), center bottom/cover no-repeat url("../images/cases/case-cobbestone-bg.jpg");
   background: linear-gradient(180deg, rgba(12, 12, 27, 0) 80%, rgba(12, 12, 27, 0.5) 100%), center bottom/cover no-repeat url("../images/cases/case-cobbestone-bg.jpg");
 }
+.case-container[data-decor-type=decor-gaben-past] .case-hero__bg-img {
+  background: -webkit-gradient(linear, left top, left bottom, color-stop(80%, rgba(12, 12, 27, 0)), to(rgba(12, 12, 27, 0.5))), center bottom/cover no-repeat url("../images/cases/case-gaben-past-bg.jpg");
+  background: linear-gradient(180deg, rgba(12, 12, 27, 0) 80%, rgba(12, 12, 27, 0.5) 100%), center bottom/cover no-repeat url("../images/cases/case-gaben-past-bg.jpg");
+}
+.case-container[data-decor-type=decor-gaben-now] .case-hero__bg-img {
+  background: -webkit-gradient(linear, left top, left bottom, color-stop(80%, rgba(12, 12, 27, 0)), to(rgba(12, 12, 27, 0.5))), center bottom/cover no-repeat url("../images/cases/case-gaben-now-bg.jpg");
+  background: linear-gradient(180deg, rgba(12, 12, 27, 0) 80%, rgba(12, 12, 27, 0.5) 100%), center bottom/cover no-repeat url("../images/cases/case-gaben-now-bg.jpg");
+}
+.case-container[data-decor-type=decor-gaben-future] .case-hero__bg-img {
+  background: -webkit-gradient(linear, left top, left bottom, color-stop(80%, rgba(12, 12, 27, 0)), to(rgba(12, 12, 27, 0.5))), center bottom/cover no-repeat url("../images/cases/case-gaben-future-bg.jpg");
+  background: linear-gradient(180deg, rgba(12, 12, 27, 0) 80%, rgba(12, 12, 27, 0.5) 100%), center bottom/cover no-repeat url("../images/cases/case-gaben-future-bg.jpg");
+}
 .case-container .case-hero {
   min-height: 70.4rem;
   -webkit-mask-image: -webkit-gradient(linear, left top, left bottom, color-stop(80%, #000), to(transparent));
