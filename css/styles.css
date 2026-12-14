@@ -12065,6 +12065,26 @@ span.draw-item__start-price svg {
   background: -webkit-gradient(linear, left top, left bottom, color-stop(80%, rgba(12, 12, 27, 0)), to(rgba(12, 12, 27, 0.5))), center bottom/cover no-repeat url("../images/cases/case-gaben-future-bg.jpg");
   background: linear-gradient(180deg, rgba(12, 12, 27, 0) 80%, rgba(12, 12, 27, 0.5) 100%), center bottom/cover no-repeat url("../images/cases/case-gaben-future-bg.jpg");
 }
+.case-container[data-decor-type=decor-venom] .case-hero__bg-img {
+  background: -webkit-gradient(linear, left top, left bottom, color-stop(80%, rgba(12, 12, 27, 0)), to(rgba(12, 12, 27, 0.5))), center bottom/cover no-repeat url("../images/cases/case-venom-bg.jpg");
+  background: linear-gradient(180deg, rgba(12, 12, 27, 0) 80%, rgba(12, 12, 27, 0.5) 100%), center bottom/cover no-repeat url("../images/cases/case-venom-bg.jpg");
+}
+.case-container[data-decor-type=decor-doctor-doom] .case-hero__bg-img {
+  background: -webkit-gradient(linear, left top, left bottom, color-stop(80%, rgba(12, 12, 27, 0)), to(rgba(12, 12, 27, 0.5))), center bottom/cover no-repeat url("../images/cases/case-doctor-doom-bg.jpg");
+  background: linear-gradient(180deg, rgba(12, 12, 27, 0) 80%, rgba(12, 12, 27, 0.5) 100%), center bottom/cover no-repeat url("../images/cases/case-doctor-doom-bg.jpg");
+}
+.case-container[data-decor-type=decor-tanos] .case-hero__bg-img {
+  background: -webkit-gradient(linear, left top, left bottom, color-stop(80%, rgba(12, 12, 27, 0)), to(rgba(12, 12, 27, 0.5))), center bottom/cover no-repeat url("../images/cases/case-tanos-bg.jpg");
+  background: linear-gradient(180deg, rgba(12, 12, 27, 0) 80%, rgba(12, 12, 27, 0.5) 100%), center bottom/cover no-repeat url("../images/cases/case-tanos-bg.jpg");
+}
+.case-container[data-decor-type=decor-dambldor] .case-hero__bg-img {
+  background: -webkit-gradient(linear, left top, left bottom, color-stop(80%, rgba(12, 12, 27, 0)), to(rgba(12, 12, 27, 0.5))), center bottom/cover no-repeat url("../images/cases/case-dambldor-bg.jpg");
+  background: linear-gradient(180deg, rgba(12, 12, 27, 0) 80%, rgba(12, 12, 27, 0.5) 100%), center bottom/cover no-repeat url("../images/cases/case-dambldor-bg.jpg");
+}
+.case-container[data-decor-type=decor-star-wars] .case-hero__bg-img {
+  background: -webkit-gradient(linear, left top, left bottom, color-stop(80%, rgba(12, 12, 27, 0)), to(rgba(12, 12, 27, 0.5))), center bottom/cover no-repeat url("../images/cases/case-star-wars-bg.jpg");
+  background: linear-gradient(180deg, rgba(12, 12, 27, 0) 80%, rgba(12, 12, 27, 0.5) 100%), center bottom/cover no-repeat url("../images/cases/case-star-wars-bg.jpg");
+}
 .case-container .case-hero {
   min-height: 70.4rem;
   -webkit-mask-image: -webkit-gradient(linear, left top, left bottom, color-stop(80%, #000), to(transparent));
@@ -12519,6 +12539,10 @@ span.draw-item__start-price svg {
 .case-hero__bg {
   position: absolute;
   inset: 0;
+  -webkit-mask-image: -webkit-gradient(linear, left top, left bottom, color-stop(80%, #000), to(transparent));
+  -webkit-mask-image: linear-gradient(to bottom, #000 80%, transparent 100%);
+  mask-image: -webkit-gradient(linear, left top, left bottom, color-stop(80%, #000), to(transparent));
+  mask-image: linear-gradient(to bottom, #000 80%, transparent 100%);
   text-align: center;
   z-index: -1;
 }
