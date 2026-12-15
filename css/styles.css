@@ -24933,6 +24933,12 @@ main:has(.top-players--christmas) {
   display: inline-block;
   vertical-align: middle;
 }
+.provably-case__params dd > picture {
+  margin-left: -0.2rem;
+  margin-bottom: -.1rem;
+  display: inline-block;
+  vertical-align: middle;
+}
 
 .provably-case__params-id {
   word-break: break-all;
@@ -25101,6 +25107,12 @@ main:has(.top-players--christmas) {
 .provably-roll__params dd svg {
   width: 1.6rem;
   height: 1.6rem;
+  display: inline-block;
+  vertical-align: middle;
+}
+.provably-roll__params dd > picture {
+  margin-left: -0.2rem;
+  margin-bottom: -.1rem;
   display: inline-block;
   vertical-align: middle;
 }
