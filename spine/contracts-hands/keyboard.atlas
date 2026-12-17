@@ -1,0 +1,17 @@
+keyboard.webp
+size:1794,1757
+filter:Linear,Linear
+arm_l_base
+bounds:869,45,894,403
+arm_l_green
+bounds:898,450,894,403
+arm_l_red
+bounds:2,450,894,403
+arm_r_base
+bounds:2,2,865,446
+arm_r_green
+bounds:869,855,865,446
+arm_r_red
+bounds:2,855,865,446
+keyboard
+bounds:2,1303,1610,452

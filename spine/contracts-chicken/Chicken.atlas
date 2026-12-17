@@ -1,0 +1,17 @@
+Chicken.webp
+size:915,847
+filter:Linear,Linear
+chicken_body
+bounds:2,2,708,751
+chicken_leg_l
+bounds:644,432,269,284
+offsets:12,0,281,284
+chicken_leg_r
+bounds:610,3,246,328
+rotate:180
+chicken_tail
+bounds:318,9,214,384
+rotate:90
+sh
+bounds:2,755,664,90
+offsets:53,34,770,158

@@ -1,0 +1,14 @@
+mouse.webp
+size:1332,1658
+filter:Linear,Linear
+mouse
+bounds:2,389,1326,634
+mouse_green
+bounds:6,1024,1324,632
+rotate:180
+mouse_red
+bounds:2,2,1324,632
+rotate:180
+sh
+bounds:2,1562,674,94
+offsets:48,32,770,158

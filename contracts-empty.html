@@ -36,6 +36,8 @@
     
     
     
+        <script src="./libs/spine/spine-webcomponents.min.js"></script>
+    
     <script defer src="./scripts/script.js"></script>
 </head>
 <body>
@@ -1165,121 +1167,190 @@
 	</div>
 </header>
     <main>
-        <div class="contract container-sm">
-    <h1 class="page-title">
-        <svg aria-hidden="true" class="grey">
-            <use xlink:href="images/sprite.svg#contracts"></use>
-        </svg>
-        Contracts
-    </h1>
-    <div class="contract__content">
-        <div class="contract__container js-contract-container">
-            <div class="contract__container-bg"></div>
-            <div class="contract__items">
-                <div class="contract__item">
-                    <div class="contract__empty-item">1</div>
-                    
-                </div>
-                <div class="contract__item">
-                    <div class="contract__empty-item">2</div>
-                    
-                </div>
-                <div class="contract__item">
-                    <div class="contract__empty-item">3</div>
-                    
-                </div>
-                <div class="contract__item">
-                    <div class="contract__empty-item">4</div>
-                    
-                </div>
-                <div class="contract__item">
-                    <div class="contract__empty-item">5</div>
-                </div>   
-                <div class="contract__item">
-                    <div class="contract__empty-item">6</div>
-                </div> 
-                <div class="contract__item">
-                    <div class="contract__empty-item">7</div>
-                </div> 
-                <div class="contract__item">
-                    <div class="contract__empty-item">8</div>
-                </div>  
-                <div class="contract__item">
-                    <div class="contract__empty-item">9</div>
-                </div> 
-                <div class="contract__item">
-                    <div class="contract__empty-item">10</div>
-                </div> 
+        <div class="contract contract--low ">
+    <div class="container-sm">
+        <h1 class="sr-only">Contracts</h1>
+        <div class="contract__controls">
+            <ul class="contract__tabs">
+                <li><button type="button" class="contract__tab contract__tab--low"><span>Low</span></button></li>
+                <li><button type="button" class="contract__tab contract__tab--medium"><span>Medium</span></button></li>
+                <li><button type="button" class="contract__tab contract__tab--high"><span>High</span></button></li>
+                <li><button type="button" class="contract__tab contract__tab--craft contract__tab--locked">
+                    <span>Craft</span>
+                    <span class="contract__tab-coming">
+                        <svg aria-hidden="true">
+                            <use xlink:href="images/sprite.svg#lock-white"></use>
+                        </svg>
+                        Coming soon
+                    </span>
+                </button></li>
+            </ul>
+            <div class="contract__gloves">
+                <input 
+                    type="radio" 
+                    name="contracts-hands" 
+                    id="contracts-hands-1"
+                    class="contract__glove contract__glove--red js-contract-hands"
+                    value="red"
+                    checked>
+                <label for="contracts-hands-1">
+                    <span class="sr-only">Режим Красные перчатки</span>
+                </label>
+                <input 
+                    type="radio" 
+                    name="contracts-hands" 
+                    id="contracts-hands-2"
+                    class="contract__glove contract__glove--green js-contract-hands"
+                    value="green">
+                <label for="contracts-hands-2">
+                    <span class="sr-only">Режим Зеленые перчатки</span>
+                </label>
             </div>
         </div>
-        <div class="contract__info">
-            <div class="contract__info-wrap">
-                <div>
-                    <div class="contract__info-item">
-                        <span class="contract__info-price">
-                            <svg aria-hidden="true" class="grey">
-                                <use xlink:href="images/sprite.svg#coin-rub"></use>
-                            </svg>
-                            <span>1 100 000.24</span>
-                        </span>
-                        <span class="contract__info-desc">The cost of your skins</span>
-                    </div>
-                    <div class="contract__info-item">
-                        <span class="contract__info-price contract__info-price--receive">
-                            <svg aria-hidden="true">
-                                <use xlink:href="images/sprite.svg#coin-rub-yellow"></use>
-                            </svg>
-                            <span>100 000</span> - <span>1 100 000.24</span>
-                        </span>
-                        <span class="contract__info-desc">You will receive skins worth</span>
-                    </div>
-                </div>
-                <div class="contract__info-sign">
-                    <span class="contract__info-desc">Your sign</span>
-                    <div class="contract__info-sign-field">
-                        <canvas></canvas>
-                        <div class="contract__info-sign-btns">
-                            <button type="button" class="btn btn--icon">
-                                <svg aria-hidden="true" class="dark-grey">
-                                    <use xlink:href="images/sprite.svg#palette"></use>
-                                </svg>
-                                Select color
-                            </button>
-                            <button type="button" class="btn btn--icon">
-                                <svg aria-hidden="true" class="dark-grey">
-                                    <use xlink:href="images/sprite.svg#brush"></use>
-                                </svg>
-                                Delete sign
-                            </button>
+        <div class="contract__content">
+            <div class="contract__screen ">
+                <div class="contract__screen-wrap">
+                    <div class="contract__screen-container">
+                        
+                            <div class="contract-card">
+    <div class="contract-card__content-empty">1</div>
+    
+</div><div class="contract-card">
+    <div class="contract-card__content-empty">2</div>
+    
+</div><div class="contract-card">
+    <div class="contract-card__content-empty">3</div>
+    
+</div><div class="contract-card">
+    <div class="contract-card__content-empty">4</div>
+    
+</div>
+                        
+                         
+                         
+                            <div class="contract-card">
+    <div class="contract-card__content-empty">5</div>
+    
+</div><div class="contract-card">
+    <div class="contract-card__content-empty">6</div>
+    
+</div><div class="contract-card">
+    <div class="contract-card__content-empty">7</div>
+    
+</div><div class="contract-card">
+    <div class="contract-card__content-empty">8</div>
+    
+</div><div class="contract-card">
+    <div class="contract-card__content-empty">9</div>
+    
+</div><div class="contract-card">
+    <div class="contract-card__content-empty">10</div>
+    
+</div> 
+                        
+                         
+                        <div class="contract__info">
+                            <div>
+                                <div class="contract__info-item">
+                                    <span class="contract__info-price">
+                                        <svg aria-hidden="true">
+                                            <use xlink:href="images/sprite.svg#coin-rub-yellow"></use>
+                                        </svg>
+                                        <span>1 100 000.24</span>
+                                    </span>
+                                    <span class="contract__info-desc">The cost of your skins</span>
+                                </div>
+                                <div class="contract__info-item">
+                                    <span class="contract__info-price contract__info-price--receive">
+                                        <svg aria-hidden="true">
+                                            <use xlink:href="images/sprite.svg#coin-rub-yellow"></use>
+                                        </svg>
+                                        <span>100 000</span> - <span>1 100 000.24</span>
+                                    </span>
+                                    <span class="contract__info-desc">You will receive skins worth</span>
+                                </div>
+                            </div>
+                            <div class="contract__info-sign">
+                                <span class="contract__info-desc">Your sign</span>
+                                <div class="contract__info-sign-field">
+                                    <canvas></canvas>
+                                    <div class="contract__info-sign-btns">
+                                        <button type="button" class="btn btn--icon">
+                                            <svg aria-hidden="true" class="dark-grey">
+                                                <use xlink:href="images/sprite.svg#palette"></use>
+                                            </svg>
+                                            Select color
+                                        </button>
+                                        <button type="button" class="btn btn--icon">
+                                            <svg aria-hidden="true" class="dark-grey">
+                                                <use xlink:href="images/sprite.svg#brush"></use>
+                                            </svg>
+                                            Delete sign
+                                        </button>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="contract__btn-wrap">
+                                <button 
+                                    type="button" 
+                                    class="contract__btn btn btn--bg-grey "
+                                    data-modal-trigger="contract-skin" 
+                                    disabled>
+                                    <span class="btn__svg-wrap">
+                                        <svg aria-hidden="true">
+                                            <use xlink:href="images/sprite.svg#contracts-blue"></use>
+                                        </svg>
+                                        <svg aria-hidden="true" class="grey">
+                                            <use xlink:href="images/sprite.svg#contracts"></use>
+                                        </svg>
+                                    </span>
+                                    Add at least 3 items
+                                    
+                                </button>
+                                <div class="contract__info-question">
+                                    <svg aria-hidden="true" class="light-grey">
+                                        <use xlink:href="images/sprite.svg#question"></use>
+                                    </svg>
+                                    <span class="contract__info-desc">Exchange 3 to 10 skins for one better one!</span>
+                                </div>
+                                
+                            </div>
                         </div>
                     </div>
                 </div>
-                <button 
-                    type="button" 
-                    class="contract__btn btn btn--bg-grey  js-contract-btn" 
-                    disabled>
-                    <span class="btn__svg-wrap">
-                        <svg aria-hidden="true">
-                            <use xlink:href="images/sprite.svg#contracts-blue"></use>
-                        </svg>
-                        <svg aria-hidden="true" class="grey">
-                            <use xlink:href="images/sprite.svg#contracts"></use>
-                        </svg>
-                    </span>
-                    Add at least 3 items
-                    
-                </button>
             </div>
-            <div class="contract__info-wrap">
-                <div class="contract__info-question">
-                    <svg aria-hidden="true" class="light-grey">
-                        <use xlink:href="images/sprite.svg#question"></use>
-                    </svg>
-                    <span class="contract__info-desc">Exchange 3 to 10 skins for one better one!</span>
-                </div>
-            </div>
+            
         </div>
     </div>
+    
+        <div class="contract__hands-wrap">
+            <div class="contract__hand">
+                <spine-skeleton
+                    identifier="contract-hand"
+                    class="contract__hand-skel"
+                    overlay-id="contract-hand"
+                    atlas="./spine/contracts-hands/keyboard.atlas"
+                    skeleton="./spine/contracts-hands/keyboard.json"
+                    fit="contain"
+                    animation="1_arm_red">
+                </spine-skeleton>
+                <spine-overlay overlay-id="contract-hand"></spine-overlay>
+            </div> 
+            <div class="contract__hand-mouse">
+                <spine-skeleton
+                    identifier="contract-hand-mouse"
+                    class="contract__hand-mouse-skel"
+                    overlay-id="contract-hand-mouse"
+                    atlas="./spine/contract-hand-mouse/mouse.atlas"
+                    skeleton="./spine/contract-hand-mouse/mouse.json"
+                    fit="contain"
+                    animation="mouse_red">
+                </spine-skeleton>
+                <spine-overlay overlay-id="contract-hand-mouse"></spine-overlay>
+            </div> 
+        </div>
+    
+    
 </div>    
         <div class="contract-inventory container-sm">
     <div class="contract-inventory__header">
@@ -2336,25 +2407,19 @@
                 <span class="modal__close-btn-icon"></span>
             </button>
             <div class="modal__content">
-                <h2 class="modal__title">You got the skin!</h2>
-                <div class="modal__skin modal__skin--covert">
-                    <div class="modal__skin-bg-wrap">
-                        <div class="modal__skin-bg">
-                            <img src="./images/skins/bg.gif" alt="" aria-hidden="true">
-                        </div>
-                    </div>
+                <div class="modal__contracts-skin">
                     <div class="modal__skin-img">
                         <img 
-                            src="https://community.akamai.steamstatic.com/economy/image/-9a81dlWLwJ2UUGcVs_nsVtzdOEdtWwKGZZLQHTxDZ7I56KU0Zwwo4NUX4oFJZEHLbXH5ApeO4YmlhxYQknCRvCo04DEVlxkKgpot6-iFABz7PLddgJR9diJmYWKk8j4OrzZgiUHsMEj07zDod332wfk_EJkMGqidYHAdQE9Zw6F8gW3k-vpg8S57cnM1zI97WffW7KT/200fx200f" 
-                            srcset="https://community.akamai.steamstatic.com/economy/image/-9a81dlWLwJ2UUGcVs_nsVtzdOEdtWwKGZZLQHTxDZ7I56KU0Zwwo4NUX4oFJZEHLbXH5ApeO4YmlhxYQknCRvCo04DEVlxkKgpot6-iFABz7PLddgJR9diJmYWKk8j4OrzZgiUHsMEj07zDod332wfk_EJkMGqidYHAdQE9Zw6F8gW3k-vpg8S57cnM1zI97WffW7KT/400fx400f 2x"
+                            src="https://community.akamai.steamstatic.com/economy/image/-9a81dlWLwJ2UUGcVs_nsVtzdOEdtWwKGZZLQHTxDZ7I56KU0Zwwo4NUX4oFJZEHLbXH5ApeO4YmlhxYQknCRvCo04DEVlxkKgpot6-iFABz7PLddgJR9diJmYWKk8j4OrzZgiUHsMEj07zDod332wfk_EJkMGqidYHAdQE9Zw6F8gW3k-vpg8S57cnM1zI97WffW7KT/570fx428f" 
+                            width="285"
+                            height="214"
                             alt="Syd Mead AUG">
                     </div>
                     <span class="modal__skin-title">Syd Mead</span>  
                     <span class="modal__skin-subtitle">AUG</span>  
                 </div>
-                <p class="modal__text">Choose what you want to do with your item.</p>
                 <div class="modal__btns">
-                    <button type="button" class="modal__sell-btn btn btn--bg-yellow">
+                    <button type="button" class="modal__sell-btn btn">
                         Sell skin for:
                         <span class="modal__btn-price">
                             <svg aria-hidden="true">
@@ -2364,15 +2429,9 @@
                         </span>
                     </button>
                     <button type="button" class="btn js-modal-close">
-                        <svg aria-hidden="true">
-                            <use xlink:href="images/sprite.svg#upgrade"></use>
-                        </svg>
                         Upgrade
                     </button>
                     <button type="button" class="btn js-modal-close">
-                        <svg aria-hidden="true">
-                            <use xlink:href="images/sprite.svg#repeat-yellow"></use>
-                        </svg>
                         Repeat
                     </button>
                 </div>
