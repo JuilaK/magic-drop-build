@@ -23008,6 +23008,7 @@ span.contract__tab-coming svg {
   width: 94%;
   height: 72%;
   background-color: #070712;
+  pointer-events: none;
 }
 @media (max-width: 1280px) {
   .contract__screen::before {
@@ -23026,6 +23027,7 @@ span.contract__tab-coming svg {
   content: "";
   display: block;
   background: center/100% 100% no-repeat url("../images/contracts/monitor.png");
+  pointer-events: none;
 }
 @media (max-width: 1280px) {
   .contract__screen::after {
@@ -28431,85 +28433,29 @@ main:has(.top-players--christmas) {
 .modal--sell-all .modal__btns .btn, .modal--sell .modal__btns .btn {
   min-width: 0;
 }
-.modal--contract-skin::before {
-  position: absolute;
-  top: 50%;
-  left: 50%;
-  content: "";
-  display: block;
-  width: 64rem;
-  max-width: 100%;
-  min-width: 50rem;
-  aspect-ratio: 0.835;
-  background: left top/contain no-repeat url("../images/contracts/contract-modal-bg.png");
-  -webkit-transform: translate(-50%, -50%);
-      -ms-transform: translate(-50%, -50%);
-          transform: translate(-50%, -50%);
+.modal--contract-skin .modal__title {
+  position: relative;
 }
-@media (max-width: 480px) {
-  .modal--contract-skin::before {
-    min-width: 48rem;
-  }
-}
-.modal--contract-skin .modal__dialog {
-  background: none;
-  -webkit-box-shadow: none;
-          box-shadow: none;
+.modal--contract-skin .modal__text {
+  margin-top: 2.4rem;
 }
 .modal--contract-skin .modal__skin-img {
-  width: 100%;
-  height: auto;
-  max-width: 30rem;
-  aspect-ratio: 1.33;
-}
-.modal--contract-skin .modal__skin-title {
-  margin-top: 0;
-  font-size: 2.8rem;
-}
-@media (max-width: 768px) {
-  .modal--contract-skin .modal__skin-title {
-    font-size: 2rem;
-  }
+  width: 28rem;
 }
 @media (max-width: 370px) {
-  .modal--contract-skin .modal__skin-title {
-    margin-top: -1.2rem;
-  }
-}
-.modal--contract-skin .modal__skin-subtitle {
-  color: rgba(255, 255, 255, 0.3);
-  font-size: 2.1rem;
-}
-@media (max-width: 768px) {
-  .modal--contract-skin .modal__skin-subtitle {
-    font-size: 1.8rem;
+  .modal--contract-skin .modal__skin-img {
+    width: 24rem;
   }
 }
 .modal--contract-skin .modal__btns {
-  max-width: 26rem;
-  margin: 0 auto;
   -ms-flex-wrap: wrap;
       flex-wrap: wrap;
-  gap: 0.4rem;
-  padding-bottom: 0;
-  padding-top: 4rem;
-}
-@media (max-width: 768px) {
-  .modal--contract-skin .modal__btns {
-    padding-top: 2.4rem;
-  }
-}
-@media (max-width: 370px) {
-  .modal--contract-skin .modal__btns {
-    padding-top: 1.6rem;
-  }
+  gap: 1.4rem;
 }
 .modal--contract-skin .modal__btns .btn {
-  min-width: auto;
   -webkit-box-flex: 0;
-      -ms-flex: 0 0 calc(50% - 0.2rem);
-          flex: 0 0 calc(50% - 0.2rem);
-  font-size: 1.2rem;
+      -ms-flex: 0 0 calc(50% - 0.7rem);
+          flex: 0 0 calc(50% - 0.7rem);
 }
 @media (max-width: 480px) {
   .modal--contract-skin .modal__btns .btn {
@@ -28525,33 +28471,6 @@ main:has(.top-players--christmas) {
   .modal--contract-skin .modal__btns .modal__sell-btn {
     -ms-flex-preferred-size: auto;
         flex-basis: auto;
-  }
-}
-.modal--contract-skin .modal__btns .modal__btn-price {
-  -webkit-column-gap: 0.2rem;
-     -moz-column-gap: 0.2rem;
-          column-gap: 0.2rem;
-}
-.modal--contract-skin .modal__btns .modal__btn-price > svg {
-  width: 1.8rem;
-  height: 1.8rem;
-  -ms-flex-negative: 0;
-      flex-shrink: 0;
-}
-@media (max-width: 768px) {
-  .modal--contract-skin .modal__btns .modal__btn-price > svg {
-    width: 1.6rem;
-    height: 1.6rem;
-  }
-}
-.modal--contract-skin .modal__btns .modal__btn-price > span {
-  color: #FFFFFF;
-  font-size: 1.8rem;
-  font-weight: 500;
-}
-@media (max-width: 768px) {
-  .modal--contract-skin .modal__btns .modal__btn-price > span {
-    font-size: 1.6rem;
   }
 }
 .modal--change-skin .modal__wrap {
@@ -30403,10 +30322,6 @@ main:has(.top-players--christmas) {
   color: rgba(255, 255, 255, 0.3);
   font-size: 1.2rem;
   line-height: 150%;
-}
-
-.modal__contracts-skin {
-  text-align: center;
 }
 
 .modal__skin-table {
