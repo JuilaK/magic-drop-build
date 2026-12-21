@@ -885,6 +885,18 @@ window.addEventListener('DOMContentLoaded', () => {
             contractCraftSkin.classList.add('contract__skin-container--show');
         }
     });
+
+    contractBtn && contractBtn.addEventListener('click', () => {
+        contractContainer.classList.add('contract__screen-container--create-anim');
+        const contractModal = document.querySelector("[data-modal-name='contract-skin']");
+        setTimeout(() => {
+            contractModal.classList.add('modal--open');
+            document.body.style.overflow = 'hidden';
+        }, 1100);
+        setTimeout(() => {
+            contractContainer.classList.remove('contract__screen-container--create-anim');
+        }, 1100);
+    });
     // END Create a contract
 
     // Click outside

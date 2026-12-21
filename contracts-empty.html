@@ -1172,45 +1172,83 @@
         <h1 class="sr-only">Contracts</h1>
         <div class="contract__controls">
             <ul class="contract__tabs">
-                <li><button type="button" class="contract__tab contract__tab--low"><span>Low</span></button></li>
-                <li><button type="button" class="contract__tab contract__tab--medium"><span>Medium</span></button></li>
-                <li><button type="button" class="contract__tab contract__tab--high"><span>High</span></button></li>
-                <li><button type="button" class="contract__tab contract__tab--craft contract__tab--locked">
-                    <span>Craft</span>
-                    <span class="contract__tab-coming">
-                        <svg aria-hidden="true">
-                            <use xlink:href="images/sprite.svg#lock-white"></use>
-                        </svg>
-                        Coming soon
-                    </span>
-                </button></li>
+                <li>
+                    <div class="tooltip tooltip--center tooltip--down">
+                        <div class="tooltip__body" role="tooltip">
+                            <p class="white">Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore</p>
+                        </div>
+                        <button type="button" class="contract__tab contract__tab--low active tooltip__toggle"><span>Low</span></button>
+                    </div>
+                </li>
+                <li>
+                    <div class="tooltip tooltip--center tooltip--down">
+                        <div class="tooltip__body" role="tooltip">
+                            <p class="white">Lorem ipsum</p>
+                        </div>
+                        <button type="button" class="contract__tab contract__tab--medium tooltip__toggle"><span>Medium</span></button>
+                    </div>
+                </li>
+                <li>
+                    <div class="tooltip tooltip--center tooltip--down">
+                        <div class="tooltip__body" role="tooltip">
+                            <p class="white">Lorem ipsum</p>
+                        </div>
+                        <button type="button" class="contract__tab contract__tab--high tooltip__toggle"><span>High</span></button>
+                    </div>
+                </li>
+                <li>
+                    <div class="tooltip tooltip--center tooltip--down">
+                        <div class="tooltip__body" role="tooltip">
+                            <p class="white">Lorem ipsum</p>
+                        </div>
+                        <button type="button" class="contract__tab contract__tab--craft tooltip__toggle contract__tab--locked">
+                            <span>Craft</span>
+                            <span class="contract__tab-coming">
+                                <svg aria-hidden="true">
+                                    <use xlink:href="images/sprite.svg#lock-white"></use>
+                                </svg>
+                                Coming soon
+                            </span>
+                        </button>
+                    </div>
+                </li>
             </ul>
             <div class="contract__gloves">
-                <input 
-                    type="radio" 
-                    name="contracts-hands" 
-                    id="contracts-hands-1"
-                    class="contract__glove contract__glove--red js-contract-hands"
-                    value="red"
-                    checked>
-                <label for="contracts-hands-1">
-                    <span class="sr-only">Режим Красные перчатки</span>
-                </label>
-                <input 
-                    type="radio" 
-                    name="contracts-hands" 
-                    id="contracts-hands-2"
-                    class="contract__glove contract__glove--green js-contract-hands"
-                    value="green">
-                <label for="contracts-hands-2">
-                    <span class="sr-only">Режим Зеленые перчатки</span>
-                </label>
+                <div class="tooltip tooltip--center tooltip--down">
+                    <div class="tooltip__body" role="tooltip">
+                        <p class="white">Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore</p>
+                    </div>
+                    <input 
+                        type="radio" 
+                        name="contracts-hands" 
+                        id="contracts-hands-1"
+                        class="contract__glove contract__glove--red js-contract-hands"
+                        value="red"
+                        checked>
+                    <label for="contracts-hands-1">
+                        <span class="sr-only">Режим Красные перчатки</span>
+                    </label>
+                </div>
+                <div class="tooltip tooltip--center tooltip--down">
+                    <div class="tooltip__body" role="tooltip">
+                        <p class="white">Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore</p>
+                    </div>
+                    <input 
+                        type="radio" 
+                        name="contracts-hands" 
+                        id="contracts-hands-2"
+                        class="contract__glove contract__glove--green js-contract-hands"
+                        value="green">
+                    <label for="contracts-hands-2" class="tooltip__toggle">
+                        <span class="sr-only">Режим Зеленые перчатки</span>
+                    </label>
+                </div>
             </div>
         </div>
         <div class="contract__content">
             <div class="contract__screen ">
                 <div class="contract__screen-wrap">
-                    <div class="contract__screen-container">
+                    <div class="contract__screen-container js-contract-container">
                         
                             <div class="contract-card">
     <div class="contract-card__content-empty">1</div>
@@ -1293,8 +1331,7 @@
                             <div class="contract__btn-wrap">
                                 <button 
                                     type="button" 
-                                    class="contract__btn btn btn--bg-grey "
-                                    data-modal-trigger="contract-skin" 
+                                    class="contract__btn btn btn--bg-grey  js-contract-btn" 
                                     disabled>
                                     <span class="btn__svg-wrap">
                                         <svg aria-hidden="true">
@@ -2399,7 +2436,7 @@
         </div>
     </div>
 </footer>
-    <div class="modal modal--contract-skin js-modal" data-modal-name="contract-skin">
+    <div class="modal modal--contract-skin modal--common js-modal" data-modal-name="contract-skin">
     <div class="modal__wrap">
         <div class="modal__dialog js-modal-dialog" role="dialog" aria-modal="true">
             <button type="button" class="modal__close-btn js-modal-close">
@@ -2407,11 +2444,8 @@
                 <span class="modal__close-btn-icon"></span>
             </button>
             <div class="modal__content">
-                <h2 class="modal__title">You got the skin!</h2>
-                <div class="modal__skin modal__skin--covert">
-                    <div class="modal__skin-bg-wrap">
-                        <div class="modal__skin-bg"></div>
-                    </div>
+                <div class="modal__contracts-skin">
+                    <span class="modal__skin-quality">FN</span>
                     <div class="modal__skin-img">
                         <img 
                             src="https://community.akamai.steamstatic.com/economy/image/-9a81dlWLwJ2UUGcVs_nsVtzdOEdtWwKGZZLQHTxDZ7I56KU0Zwwo4NUX4oFJZEHLbXH5ApeO4YmlhxYQknCRvCo04DEVlxkKgpot6-iFABz7PLddgJR9diJmYWKk8j4OrzZgiUHsMEj07zDod332wfk_EJkMGqidYHAdQE9Zw6F8gW3k-vpg8S57cnM1zI97WffW7KT/570fx428f" 
@@ -2419,12 +2453,12 @@
                             height="214"
                             alt="Syd Mead AUG">
                     </div>
+                    <span class="modal__skin-phase">Sapphire</span>
                     <span class="modal__skin-title">Syd Mead</span>  
                     <span class="modal__skin-subtitle">AUG</span>  
                 </div>
-                <p class="modal__text">Choose what you want to do with your item.</p>
                 <div class="modal__btns">
-                    <button type="button" class="modal__sell-btn btn btn--bg-yellow">
+                    <button type="button" class="modal__sell-btn btn">
                         Sell skin for:
                         <span class="modal__btn-price">
                             <svg aria-hidden="true">
@@ -2434,15 +2468,9 @@
                         </span>
                     </button>
                     <button type="button" class="btn js-modal-close">
-                        <svg aria-hidden="true">
-                            <use xlink:href="images/sprite.svg#upgrade"></use>
-                        </svg>
                         Upgrade
                     </button>
                     <button type="button" class="btn js-modal-close">
-                        <svg aria-hidden="true">
-                            <use xlink:href="images/sprite.svg#repeat-yellow"></use>
-                        </svg>
                         Repeat
                     </button>
                 </div>
