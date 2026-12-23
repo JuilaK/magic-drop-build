@@ -1021,34 +1021,52 @@
 </div>
 		</div>
 	</div>
-	<div class="header__promo header__promo--with-input">
+	<div class="header__promo header__promo--with-code">
 		<div class="header__promo-wrap">
-			<ul class="header__promo-nav">
-				<li>
-					<a href=".#" class="header__promo-link">
-						<svg aria-hidden="true" class="header__promo-link-icon">
-							<use xlink:href="images/sprite.svg#live-trades"></use>
+			<div class="header__promo-left-part">
+				<ul class="header__promo-nav">
+					<li>
+						<a href=".#" class="header__promo-link">
+							<svg aria-hidden="true" class="header__promo-link-icon">
+								<use xlink:href="images/sprite.svg#live-trades"></use>
+							</svg>
+							<span class="header__promo-link-title">Live трейды</span>
+						</a>
+					</li>
+					<li>
+						<a href=".#" class="header__promo-link">
+							<svg aria-hidden="true" class="header__promo-link-icon">
+								<use xlink:href="images/sprite.svg#trophy"></use>
+							</svg>
+							<span class="header__promo-link-title">Топ игроки</span>
+						</a>
+					</li>
+					<li>
+						<a href=".#" class="header__promo-link">
+							<svg aria-hidden="true" class="header__promo-link-icon">
+								<use xlink:href="images/sprite.svg#provably-fair"></use>
+							</svg>
+							<span class="header__promo-link-title">Provably fair</span>
+						</a>
+					</li>
+				</ul>
+				<div class="header__promo-code promo-code">
+					<div class="promo-code__discount"><span>+20%</span></div>
+					<div class="promo-code__code-wrap">
+						<span class="promo-code__code">MD-2JA4-35TJ-J1AI</span>
+						<div class="promo-code__count" style="--promo-code-progress: 55%;">
+							<span>580</span>
+							<span>/1000</span>
+						</div>
+					</div>
+					<button type="button" class="promo-code__btn btn btn--icon">
+						<svg aria-hidden="true">
+							<use xlink:href="images/sprite.svg#copy"></use>
 						</svg>
-						<span class="header__promo-link-title">Live трейды</span>
-					</a>
-				</li>
-				<li>
-					<a href=".#" class="header__promo-link">
-						<svg aria-hidden="true" class="header__promo-link-icon">
-							<use xlink:href="images/sprite.svg#trophy"></use>
-						</svg>
-						<span class="header__promo-link-title">Топ игроки</span>
-					</a>
-				</li>
-				<li>
-					<a href=".#" class="header__promo-link">
-						<svg aria-hidden="true" class="header__promo-link-icon">
-							<use xlink:href="images/sprite.svg#provably-fair"></use>
-						</svg>
-						<span class="header__promo-link-title">Provably fair</span>
-					</a>
-				</li>
-			</ul>
+						Копировать
+					</button>
+				</div>
+			</div>
 			<div class="header__promo-controls">
 				<div>
 					<a href=".#" class="header__promo-social-link btn btn--icon">
@@ -1451,7 +1469,7 @@
                             <article class="profile-event">
     <picture class="profile-event__img">
         <source srcset="./images/event/rewards-back-to-school.webp" type="image/webp">
-        <img src="srcImage" width="127" height="127" alt="Back to school">
+        <img src="./images/event/rewards-back-to-school.png" width="127" height="127" alt="Back to school">
     </picture>
     <span class="profile-event__desc">Event</span>
     <h2 class="profile-event__title">Back to school</h2>
@@ -1463,7 +1481,7 @@
 </article><article class="profile-event">
     <picture class="profile-event__img">
         <source srcset="./images/event/rewards-10-years.webp" type="image/webp">
-        <img src="srcImage" width="127" height="127" alt="10 Years Magicdrop">
+        <img src="./images/event/rewards-10-years.png" width="127" height="127" alt="10 Years Magicdrop">
     </picture>
     <span class="profile-event__desc">Event</span>
     <h2 class="profile-event__title">10 Years Magicdrop</h2>
@@ -1475,7 +1493,7 @@
 </article><article class="profile-event">
     <picture class="profile-event__img">
         <source srcset="./images/event/rewards-beach-chaos.webp" type="image/webp">
-        <img src="srcImage" width="127" height="127" alt="Beach chaos">
+        <img src="./images/event/rewards-beach-chaos.png" width="127" height="127" alt="Beach chaos">
     </picture>
     <span class="profile-event__desc">Event</span>
     <h2 class="profile-event__title">Beach chaos</h2>
@@ -1487,7 +1505,7 @@
 </article><article class="profile-event">
     <picture class="profile-event__img">
         <source srcset="./images/event/rewards-garden-of-the-skins.webp" type="image/webp">
-        <img src="srcImage" width="127" height="127" alt="Garden of the skins">
+        <img src="./images/event/rewards-garden-of-the-skins.png" width="127" height="127" alt="Garden of the skins">
     </picture>
     <span class="profile-event__desc">Event</span>
     <h2 class="profile-event__title">Garden of the skins</h2>
@@ -1499,7 +1517,7 @@
 </article><article class="profile-event">
     <picture class="profile-event__img">
         <source srcset="./images/event/rewards-magic-christmas.webp" type="image/webp">
-        <img src="srcImage" width="127" height="127" alt="Magic Christmas">
+        <img src="./images/event/rewards-magic-christmas.png" width="127" height="127" alt="Magic Christmas">
     </picture>
     <span class="profile-event__desc">Event</span>
     <h2 class="profile-event__title">Magic Christmas</h2>
@@ -1511,7 +1529,7 @@
 </article><article class="profile-event">
     <picture class="profile-event__img">
         <source srcset="./images/event/rewards-trick-drop.webp" type="image/webp">
-        <img src="srcImage" width="127" height="127" alt="Trick Drop">
+        <img src="./images/event/rewards-trick-drop.png" width="127" height="127" alt="Trick Drop">
     </picture>
     <span class="profile-event__desc">Event</span>
     <h2 class="profile-event__title">Trick Drop</h2>

@@ -75,6 +75,8 @@ window.addEventListener('DOMContentLoaded', () => {
     const slideGiveawaysItemContainer = document.querySelector('.giveaways-distr__slider');
     const slideHeroBannersContainer = document.querySelector('.hero-banners__slider');
     const slideSkinsContainer = document.querySelector('.skins__cases-slider');
+    const slideCasesContainer = document.querySelector('.calendar-cases__slider');
+    const slideMainHeroContainer = document.querySelector('.main-hero__slider');
 
     if (!!slideContainer) {
         const splide = new Splide( '.skins-slider.splide', {
@@ -155,6 +157,26 @@ window.addEventListener('DOMContentLoaded', () => {
             interval: 2500,
         } );
         splide.mount();
+    }
+
+    if (!!slideMainHeroContainer) {
+        const splide = new Splide( '.main-hero__slider', {
+            perPage: 1,
+            type: 'loop',
+            paginationKeyboard: true,
+            autoplay: true,
+            interval: 4000,
+        } );
+        splide.mount();
+
+        const splideSm = new Splide( '.main-hero__slider-sm', {
+            perPage: 1,
+            type: 'loop',
+            paginationKeyboard: true,
+            autoplay: true,
+            interval: 4000,
+        } );
+        splideSm.mount();
     }
 
     const slideGiveawaySkinsContainer = document.querySelector('.js-giveaway-slider');
@@ -323,6 +345,77 @@ window.addEventListener('DOMContentLoaded', () => {
     }
 
     //END Splide slider
+
+    // Main hero rename
+    const mainHeroRename = document.querySelector('.js-main-hero-rename');
+
+    if (!!mainHeroRename) {
+        const renameBtn = document.querySelector('.js-main-hero-rename-btn');
+        const form = mainHeroRename.querySelector('.js-main-hero-rename-form');
+        const input = mainHeroRename.querySelector('.js-main-hero-rename-input');
+        const name = mainHeroRename.querySelector('.js-main-hero-rename-name');
+
+        const setState = (state) => {
+            mainHeroRename.classList.toggle(
+                'main-hero__rename--edit',
+                state === 'edit'
+            );
+
+            mainHeroRename.classList.toggle(
+                'main-hero__rename--saved',
+                state === 'saved'
+            );
+        };
+
+        const startEditing = () => {
+            input.value = name.textContent;
+
+            setState('edit');
+
+            input.focus();
+            input.select();
+        };
+
+        renameBtn.addEventListener('click', startEditing);
+
+        form.addEventListener('submit', (e) => {
+            e.preventDefault();
+
+            const value = input.value.trim();
+
+            if (!value) {
+                input.focus();
+                return;
+            }
+
+            name.textContent = value;
+
+            setState('saved');
+        });
+
+        form.addEventListener('focusout', (e) => {
+            if (!mainHeroRename.classList.contains('main-hero__rename--edit')) {
+                return;
+            }
+
+            if (!form.contains(e.relatedTarget)) {
+                input.value = '';
+                setState('initial');
+            }
+        });
+
+        input.addEventListener('keydown', (e) => {
+            if (e.key === 'Escape') {
+                const hasName = Boolean(name.textContent);
+
+                setState(hasName ? 'saved' : 'initial');
+
+                (hasName ? editBtn : renameBtn).focus();
+            }
+        });
+    }
+
+    // END Main hero rename
 
     const tabsList = document.querySelectorAll('.skins-list__tabs-wrap .tab');
     const tabsListContent = document.querySelectorAll('.splide__track > *');
@@ -1077,6 +1170,18 @@ window.addEventListener('DOMContentLoaded', () => {
         caseContainer.dataset.decorType = event.target.id;
     });
     // END Change case decor
+
+    // Change hero decor
+    const mainHeroContainer = document.querySelector(".js-main-hero");
+    const heroDecors = document.querySelector(".js-main-hero-decors");
+    !!heroDecors && heroDecors.addEventListener('change', (event) => {
+        if (!event.target.matches('input[type="radio"]')) {
+            return;
+        }
+
+        mainHeroContainer.dataset.decorType = event.target.id;
+    });
+    // END Change hero decor
 
     // Open win cards
     const openWinRareBtn = document.querySelector(".js-open-win-rare");
