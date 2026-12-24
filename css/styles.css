@@ -4998,12 +4998,26 @@ td.table__chance > span {
 }
 
 .header__promo-code {
+  -webkit-transform: translate(-50%, -50%);
+      -ms-transform: translate(-50%, -50%);
+          transform: translate(-50%, -50%);
+  position: absolute;
+  top: 50%;
+  left: 50%;
   display: -webkit-inline-box;
   display: -ms-inline-flexbox;
   display: inline-flex;
   -webkit-box-align: center;
       -ms-flex-align: center;
           align-items: center;
+}
+@media (max-width: 1900px) {
+  .header__promo-code {
+    position: static;
+    -webkit-transform: none;
+        -ms-transform: none;
+            transform: none;
+  }
 }
 @media (max-width: 480px) {
   .header__promo-code {
@@ -40445,14 +40459,21 @@ main:has(.top-players--christmas) {
 }
 
 .main-hero {
+  position: relative;
   margin-top: -6.4rem;
   padding-bottom: 4rem;
   padding-top: 9.6rem;
+  mask-image: -webkit-gradient(linear, left top, left bottom, color-stop(90%, black), to(transparent));
+  mask-image: linear-gradient(to bottom, black 90%, transparent 100%);
+  -webkit-mask-image: -webkit-gradient(linear, left top, left bottom, color-stop(90%, black), to(transparent));
+  -webkit-mask-image: linear-gradient(to bottom, black 90%, transparent 100%);
 }
 @media (max-width: 1024px) {
   .main-hero {
     padding-bottom: 0;
     background: none !important;
+    mask-image: none;
+    -webkit-mask-image: none;
   }
 }
 .main-hero[data-decor-type=decor-md-1] {
@@ -40463,6 +40484,14 @@ main:has(.top-players--christmas) {
 }
 .main-hero[data-decor-type=decor-md-map] {
   background: left center/cover no-repeat url("../images/main-hero/hero-md-map-bg.jpg");
+}
+.main-hero + .container-lg {
+  margin-top: -4rem;
+}
+@media (max-width: 1024px) {
+  .main-hero + .container-lg {
+    margin-top: 0;
+  }
 }
 
 .main-hero__content {
@@ -40482,10 +40511,10 @@ main:has(.top-players--christmas) {
   display: grid;
   -ms-grid-columns: 2fr 1.2rem 1fr;
   grid-template-columns: 2fr 1fr;
-  -ms-grid-rows: 25.2rem 1.2rem 25.2rem;
-  grid-template-rows: repeat(2, 25.2rem);
+  -ms-grid-rows: 28.9rem 1.2rem 28.9rem;
+  grid-template-rows: repeat(2, 28.9rem);
   gap: 1.2rem;
-  max-width: 66.2rem;
+  max-width: 76rem;
   width: 100%;
 }
 
@@ -40507,6 +40536,13 @@ main:has(.top-players--christmas) {
 .main-hero__banners > *:nth-child(4) {
   -ms-grid-row: 3;
   -ms-grid-column: 3;
+}
+@media (max-width: 1900px) {
+  .main-hero__banners {
+    -ms-grid-rows: (25.2rem)[2];
+    grid-template-rows: repeat(2, 25.2rem);
+    max-width: 66.2rem;
+  }
 }
 @media (max-width: 1024px) {
   .main-hero__banners {
