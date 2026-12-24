@@ -338,8 +338,29 @@ window.addEventListener('DOMContentLoaded', () => {
             height: '25.9rem',
             autoWidth: true,
             classes: {
-                arrow : 'btn btn--icon splide__arrow your-class-arrow',
+                arrow : 'btn btn--icon splide__arrow',
         }
+        } );
+        splide.mount();
+    }
+
+    if (!!slideCasesContainer) {
+        const splide = new Splide( '.calendar-cases__slider', {
+            perPage: 5,
+            pagination: false,
+            paginationKeyboard: true,
+            gap: '.8rem',
+            breakpoints: {
+                1440: {
+                    perPage: 4
+                },
+                1280: {
+                    perPage: 3
+                },
+                768: {
+                    perPage: 2
+                }
+            }
         } );
         splide.mount();
     }
