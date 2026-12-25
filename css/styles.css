@@ -8744,7 +8744,8 @@ span.header__volume-value {
   pointer-events: none;
 }
 
-.case__unavailable-text {
+.case__unavailable-text,
+.case__active-text {
   -webkit-transform: translateX(-50%);
       -ms-transform: translateX(-50%);
           transform: translateX(-50%);
@@ -8755,7 +8756,6 @@ span.header__volume-value {
   padding-right: 0.2rem;
   background-color: #0C0C1B;
   border-radius: 0.4rem;
-  color: #555560;
   cursor: default;
   font-size: 1.8rem;
   text-transform: uppercase;
@@ -8763,6 +8763,14 @@ span.header__volume-value {
       -ms-transform: translate(-50%, 50%);
           transform: translate(-50%, 50%);
   z-index: 2;
+}
+
+.case__unavailable-text {
+  color: #555560;
+}
+
+.case__active-text {
+  color: #ffe500;
 }
 
 .case__coins {
@@ -57386,6 +57394,8 @@ button.secret-how__note-header::after {
   min-width: 20rem;
   background: right top/cover no-repeat url("../images/calendar/hero-gift-bg.svg");
   text-align: center;
+  -webkit-perspective: 30rem;
+          perspective: 30rem;
 }
 @media (max-width: 480px) {
   .calendar-hero__gift {
@@ -57393,8 +57403,31 @@ button.secret-how__note-header::after {
   }
 }
 
+@-webkit-keyframes giftRotate {
+  0%, 100% {
+    -webkit-transform: rotateY(-15deg);
+            transform: rotateY(-15deg);
+  }
+  50% {
+    -webkit-transform: rotateY(15deg);
+            transform: rotateY(15deg);
+  }
+}
+
+@keyframes giftRotate {
+  0%, 100% {
+    -webkit-transform: rotateY(-15deg);
+            transform: rotateY(-15deg);
+  }
+  50% {
+    -webkit-transform: rotateY(15deg);
+            transform: rotateY(15deg);
+  }
+}
 .calendar-hero__gift-img {
   height: auto;
+  -webkit-animation: giftRotate 6s ease-in-out infinite;
+          animation: giftRotate 6s ease-in-out infinite;
 }
 
 .calendar-hero__btn {
@@ -57419,6 +57452,27 @@ button.secret-how__note-header::after {
   }
 }
 
+@-webkit-keyframes giftFloat {
+  0% {
+    -webkit-transform: translateY(0.2rem) rotate(-1.5deg);
+            transform: translateY(0.2rem) rotate(-1.5deg);
+  }
+  100% {
+    -webkit-transform: translateY(-0.9rem) rotate(1.5deg);
+            transform: translateY(-0.9rem) rotate(1.5deg);
+  }
+}
+
+@keyframes giftFloat {
+  0% {
+    -webkit-transform: translateY(0.2rem) rotate(-1.5deg);
+            transform: translateY(0.2rem) rotate(-1.5deg);
+  }
+  100% {
+    -webkit-transform: translateY(-0.9rem) rotate(1.5deg);
+            transform: translateY(-0.9rem) rotate(1.5deg);
+  }
+}
 .calendar-gift {
   display: -webkit-box;
   display: -ms-flexbox;
@@ -57453,6 +57507,39 @@ button.secret-how__note-header::after {
       -ms-transform: translateY(-55%);
           transform: translateY(-55%);
 }
+.calendar-gift::after {
+  position: absolute;
+  inset: 0;
+  content: "";
+  background-color: rgba(12, 12, 27, 0.6);
+  z-index: 2;
+}
+.calendar-gift:nth-child(2) {
+  --float-delay: -1.1s;
+}
+.calendar-gift:nth-child(3) {
+  --float-delay: -2.3s;
+}
+.calendar-gift:nth-child(4) {
+  --float-delay: -.6s;
+}
+.calendar-gift:nth-child(5) {
+  --float-delay: -1.9s;
+}
+.calendar-gift:nth-child(6) {
+  --float-delay: -3.6s;
+}
+.calendar-gift--active::after {
+  content: none;
+}
+.calendar-gift--active .calendar-gift__day {
+  --flag-color: #163839;
+  color: #81e9c6;
+}
+.calendar-gift--active .calendar-gift__imgs {
+  -webkit-animation: giftFloat 2.6s ease-in-out var(--float-delay, 0s) infinite alternate;
+          animation: giftFloat 2.6s ease-in-out var(--float-delay, 0s) infinite alternate;
+}
 .calendar-gift--active .calendar-gift__img {
   opacity: 0;
   visibility: hidden;
@@ -57461,38 +57548,40 @@ button.secret-how__note-header::after {
   opacity: 1;
   visibility: visible;
 }
+.calendar-gift--active .calendar-gift__sum-title,
+.calendar-gift--active .calendar-gift__sum {
+  opacity: 1;
+  visibility: visible;
+  pointer-events: all;
+}
 .calendar-gift--current {
-  -webkit-box-shadow: inset 0 -0.5rem 1.2rem 0 #1f1f2e, 0 0.8rem 2.4rem 0 rgba(221, 201, 22, 0.5), 0 0.4rem 0 0 #DDC916;
-          box-shadow: inset 0 -0.5rem 1.2rem 0 #1f1f2e, 0 0.8rem 2.4rem 0 rgba(221, 201, 22, 0.5), 0 0.4rem 0 0 #DDC916;
+  -webkit-box-shadow: 0 0 2.4rem rgba(221, 201, 22, 0.45), inset 0 0 1.6rem rgba(221, 201, 22, 0.33);
+          box-shadow: 0 0 2.4rem rgba(221, 201, 22, 0.45), inset 0 0 1.6rem rgba(221, 201, 22, 0.33);
+  outline: thin solid #DDC916;
+}
+.calendar-gift--current::after {
+  content: none;
+}
+.calendar-gift--current .calendar-gift__day {
+  --flag-color: #DDC916;
+  color: #26230A;
+}
+.calendar-gift--current .calendar-gift__sum-title,
+.calendar-gift--current .calendar-gift__sum {
+  opacity: 1;
+  visibility: visible;
+  pointer-events: all;
 }
 
 .calendar-gift__day {
+  --flag-color: #313149;
+  --flag-depth: .6rem;
   position: relative;
-  padding: 0.2rem 0.4rem 0.4rem;
-  background-color: #DDC916;
-  color: #26230A;
+  padding: 0.2rem 0.8rem calc(0.4rem + var(--flag-depth));
+  background-color: var(--flag-color);
+  color: #8484A7;
   font-size: 1.4rem;
-}
-.calendar-gift__day::before, .calendar-gift__day::after {
-  position: absolute;
-  bottom: 0;
-  width: 50%;
-  height: 0.6rem;
-  content: "";
-  display: block;
-  background: left top/100% 100% no-repeat url("../images/calendar/day-angle.svg");
-}
-.calendar-gift__day::before {
-  left: 0;
-  -webkit-transform: translateY(100%);
-      -ms-transform: translateY(100%);
-          transform: translateY(100%);
-}
-.calendar-gift__day::after {
-  right: 0;
-  -webkit-transform: translateY(100%) scale(-1, 1);
-      -ms-transform: translateY(100%) scale(-1, 1);
-          transform: translateY(100%) scale(-1, 1);
+  clip-path: polygon(0 0, 100% 0, 100% 100%, 50% calc(100% - var(--flag-depth)), 0 100%);
 }
 
 .calendar-gift__imgs {
@@ -57551,6 +57640,9 @@ button.secret-how__note-header::after {
   margin-top: 1.2rem;
   color: #8484A7;
   font-size: 1.4rem;
+  opacity: 0;
+  visibility: hidden;
+  pointer-events: none;
 }
 
 .calendar-gift__sum {
@@ -57567,6 +57659,9 @@ button.secret-how__note-header::after {
      -moz-column-gap: 0.4rem;
           column-gap: 0.4rem;
   margin-top: 1.2rem;
+  opacity: 0;
+  visibility: hidden;
+  pointer-events: none;
 }
 .calendar-gift__sum > svg {
   width: 2rem;
