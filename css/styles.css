@@ -26146,7 +26146,7 @@ main:has(.top-players--christmas) {
 }
 .provably-case__params dd > picture {
   margin-left: -0.2rem;
-  margin-bottom: -.1rem;
+  margin-bottom: -0.1rem;
   display: inline-block;
   vertical-align: middle;
 }
@@ -26323,7 +26323,7 @@ main:has(.top-players--christmas) {
 }
 .provably-roll__params dd > picture {
   margin-left: -0.2rem;
-  margin-bottom: -.1rem;
+  margin-bottom: -0.1rem;
   display: inline-block;
   vertical-align: middle;
 }
@@ -40765,7 +40765,7 @@ main:has(.top-players--christmas) {
 }
 
 .main-hero__slide-desc {
-  font-size: 1.2rem;
+  font-size: 1.4rem;
 }
 
 .main-hero__slide-btn,
@@ -40782,8 +40782,7 @@ main:has(.top-players--christmas) {
           box-shadow: none;
   color: #FFFFFF;
   cursor: pointer;
-  font-size: 1.2rem;
-  font-weight: 700;
+  font-size: 1.4rem;
   -webkit-transition: color 0.2s ease-out, background-color 0.2s ease-out;
   transition: color 0.2s ease-out, background-color 0.2s ease-out;
 }
