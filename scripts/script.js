@@ -50,20 +50,30 @@ window.addEventListener('DOMContentLoaded', () => {
     const spineContainers = document.querySelectorAll('.js-spine-animation');
     let upgradeBodySpine = null;
     let upgradeHandsSpine = null;
+    let upgradeLootBodySpine = null;
+    let upgradeLootHandsSpine = null;
 
     if ((spineContainers.length != 0) && (typeof spine !== 'undefined')) {
         Promise.all([
             spine.getSkeleton('upgrade-body').whenReady,
-            spine.getSkeleton('upgrade-hands').whenReady
-        ]).then(([body, hands]) => {
+            spine.getSkeleton('upgrade-hands').whenReady,
+            spine.getSkeleton('upgrade-loot-body').whenReady,
+            spine.getSkeleton('upgrade-loot-hands').whenReady
+        ]).then(([body, hands, lootBody, lootHands]) => {
             upgradeBodySpine = body;
             upgradeHandsSpine = hands;
+            upgradeLootBodySpine = lootBody;
+            upgradeLootHandsSpine = lootHands;
 
             const bodyTrack = body.state.setAnimation(0, 'idle', true);
             const handsTrack = hands.state.setAnimation(0, 'idle', true);
+            const lootBodyTrack = lootBody.state.setAnimation(0, 'idle', true);
+            const lootHandsTrack = lootHands.state.setAnimation(0, 'idle', true);
 
             bodyTrack.trackTime = 0;
             handsTrack.trackTime = 0;
+            lootBodyTrack.trackTime = 0;
+            lootHandsTrack.trackTime = 0;
         });
     }
     // END Spine animation
@@ -817,22 +827,205 @@ window.addEventListener('DOMContentLoaded', () => {
     const upgradeCloseBtn = document.querySelector('.js-upgrade-close-btn');
     const uprgadeFastCheckbox = document.querySelector('.js-upgrade-fast-checkbox');
     const upgradeMagicToggle = document.querySelector('.js-upgrade-magic-toggle');
+    const upgradeArrow = upgradeBlock?.querySelector('.js-provability-arrow');
     
+    const setWinUpgradeAnimation = () => {
+        const angle = getComputedStyle(upgradeBlock).getPropertyValue('--rotation-arrow-round');
+        const durationAnimation = (6*360 + parseInt(angle))/360;
+        document.documentElement.style.setProperty('--rotation-arrow-duration', `${durationAnimation}s`);
+
+        upgradeBlock.classList.add('upgrade--win');
+        const duration = upgradeBlock.classList.contains('upgrade--fast') ? 750 : durationAnimation*1000;
+        setTimeout(() => {
+            upgradeBtns.classList.add('upgrade__btns--hide');
+            upgradeWinBtns.classList.add('upgrade__btns--show');
+            upgradeBodySpine.state.setAnimation(0, 'win', true);
+            upgradeHandsSpine.state.setAnimation(0, 'win', true);
+        }, duration);
+    }
+    // Запускает вращение стрелки, когда открыт режим ограбления(желтые секции)
+    const spinHeistArrow = async (angleProperty = '--rotation-heist-arrow-round') => {
+        const styles = getComputedStyle(upgradeBlock);
+        const startAngle = parseFloat(
+            styles.getPropertyValue('--rotation-heist-arrow-current').trim()
+            || styles.getPropertyValue('--rotation-loot-arrow-round')
+        );
+
+        const targetAngle = parseFloat(
+            styles.getPropertyValue(angleProperty)
+        );
+
+        const isFast = upgradeBlock.classList.contains('upgrade--fast');
+        const turns = isFast ? 3 : 6;
+
+        // Расчёт дополнительного поворота против часовой стрелки
+        const delta = ((startAngle - targetAngle) % 360 + 360) % 360;
+
+        const endAngle = startAngle - turns * 360 - delta;
+
+        const duration = isFast
+            ? 750
+            : Math.abs(endAngle - startAngle) / 360 * 1000;
+
+        const animation = upgradeArrow.animate(
+            [
+                { transform: `translateX(-50%) rotate(${startAngle}deg)` },
+                { transform: `translateX(-50%) rotate(${endAngle}deg)` }
+            ],
+            {
+                duration,
+                easing: 'cubic-bezier(0, 0, 0.15, 1)',
+                fill: 'forwards'
+            }
+        );
+
+        await animation.finished;
+
+        // Запоминаем конечное положение стрелки
+        upgradeBlock.style.setProperty('--rotation-heist-arrow-current',`${targetAngle}deg`);
+        animation.cancel();
+    };
+
+    const wait = (ms) => new Promise(resolve => setTimeout(resolve, ms));
+
+    const waitArrowAnimation = (name) => {
+        const animation = upgradeArrow.getAnimations().find(
+            animation => animation.animationName === name
+        );
+
+        if (!animation) {
+            throw new Error(`Animation ${name} not found`);
+        }
+
+        return animation.finished;
+    };
+
+    const setActiveLootSector = (angle = null) => {
+        const sectors = upgradeBlock.querySelectorAll('.upgrade__loot-wheel-sector');
+
+        const sectorNames = ['top', 'right', 'bottom', 'left'];
+
+        const normalizedAngle = ((angle % 360) + 360) % 360;
+        const sectorIndex = Math.round(normalizedAngle / 90) % 4;
+
+        const activeSector = angle !== null
+            ? sectorNames[sectorIndex]
+            : null;
+
+        sectors.forEach(sector => {
+            const isActive = sector.classList.contains(
+                `upgrade__loot-wheel-sector--${activeSector}`
+            );
+
+            sector.classList.toggle(
+                'upgrade__loot-wheel-sector--active',
+                activeSector !== null && isActive
+            );
+
+            sector.classList.toggle(
+                'upgrade__loot-wheel-sector--inactive',
+                activeSector !== null && !isActive
+            );
+        });
+    };
+
+    const upgradeProvability = upgradeBlock?.querySelector('.upgrade__provability');
+    const playUpgradePulse = () => {
+        upgradeProvability.classList.add('upgrade__provability--pulse');
+    };
+
+    upgradeProvability?.addEventListener('animationend', (event) => {
+        if (
+            event.target === upgradeProvability &&
+            event.animationName === 'showUpgradeCircle' &&
+            event.pseudoElement === '::after'
+        ) {
+            upgradeProvability.classList.remove('upgrade__provability--pulse');
+        }
+    });
+
+    let isLootRunning = false;
+
+    const setWinLootUpgradeAnimation = async (heistAngles = ['--rotation-heist-arrow-round']) => {
+        if (isLootRunning) return;
+        isLootRunning = true;
+
+        try {
+            const styles = getComputedStyle(upgradeBlock);
+            const angle = parseFloat(
+                styles.getPropertyValue('--rotation-arrow-round')
+            );
+            const angleLoot = parseFloat(
+                styles.getPropertyValue('--rotation-loot-arrow-round')
+            );
+            const durationAnimation = (6 * 360 + angle) / 360;
+            const durationLootAnimation = (6 * 360 + angleLoot) / 360;
+
+            document.documentElement.style.setProperty('--rotation-arrow-duration',`${durationAnimation}s`);
+            document.documentElement.style.setProperty('--rotation-loot-arrow-duration',`${durationLootAnimation}s`);
+
+            upgradeBlock.style.removeProperty('--rotation-heist-arrow-current');
+
+            // Первое вращение
+            upgradeBlock.classList.add('upgrade--rotate-arrow');
+
+            await waitArrowAnimation('roundArrow');
+            playUpgradePulse();
+            await wait(1200);
+
+            // Вращение Loot
+            upgradeBlock.classList.add('upgrade--loot');
+
+            await waitArrowAnimation('roundLootArrow');
+            playUpgradePulse();
+
+            if (heistAngles.length) {
+                // Переход в Heist
+                upgradeBlock.classList.add('upgrade--heist');
+
+                setActiveLootSector(angleLoot);
+
+                await wait(1000);
+
+                // Все вращения Heist
+                for (const [index, property] of heistAngles.entries()) {
+                    setActiveLootSector();
+                    await spinHeistArrow(property);
+                    playUpgradePulse();
+
+                    const currentAngle = parseFloat(
+                        upgradeBlock.style.getPropertyValue(
+                            '--rotation-heist-arrow-current'
+                        )
+                    );
+
+                    setActiveLootSector(currentAngle);
+
+                    if (index < heistAngles.length - 1) {
+                        await wait(1200);
+                    }
+                }
+            }
+
+            // Отображение результата
+            upgradeBtns.classList.add('upgrade__btns--hide');
+            upgradeWinBtns.classList.add('upgrade__btns--show');
+            upgradeBlock.classList.add('upgrade--win');
+
+            upgradeLootBodySpine.state.setAnimation(0, 'win', true);
+            upgradeLootHandsSpine.state.setAnimation(0, 'win', true);
+
+        } catch (error) {
+            console.error(error);
+        } finally {
+            isLootRunning = false;
+        }
+    }
+
     upgradeBtn && upgradeBtn.addEventListener('click', () => {
         if (!upgradeBlock.classList.contains('upgrade--magic')) {
-            const angle = getComputedStyle(upgradeBlock).getPropertyValue('--rotation-arrow-round');
-            const durationAnimation = (6*360 + parseInt(angle))/360;
-            document.documentElement.style.setProperty('--rotation-arrow-duration', `${durationAnimation}s`);
-
-            upgradeBlock.classList.add('upgrade--win');
-            const duration = upgradeBlock.classList.contains('upgrade--fast') ? 750 : durationAnimation*1000;
-            setTimeout(() => {
-                upgradeBtns.classList.add('upgrade__btns--hide');
-                upgradeWinBtns.classList.add('upgrade__btns--show');
-                upgradeBodySpine.state.setAnimation(0, 'win', true);
-                upgradeHandsSpine.state.setAnimation(0, 'win', true);
-                showWinConfetti();
-            }, duration);
+            // setWinUpgradeAnimation();
+            setWinLootUpgradeAnimation(['--rotation-heist-arrow-round', '--rotation-heist-arrow-round-2']);
         } else {
             upgradeBlock.classList.add('upgrade--win');
             upgradeBlock.classList.add('upgrade--fast-rotate');
@@ -850,10 +1043,21 @@ window.addEventListener('DOMContentLoaded', () => {
         if (upgradeBlock.classList.contains('upgrade--win')) {
             upgradeBlock.classList.remove('upgrade--win');
         }
+        if (upgradeBlock.classList.contains('upgrade--loot')) {
+            upgradeBlock.classList.remove('upgrade--loot');
+        }
+        if (upgradeBlock.classList.contains('upgrade--heist')) {
+            upgradeBlock.classList.remove('upgrade--heist');
+        }
+        if (upgradeBlock.classList.contains('upgrade--rotate-arrow')) {
+            upgradeBlock.classList.remove('upgrade--rotate-arrow');
+        }
         upgradeBtns.classList.remove('upgrade__btns--hide');
         upgradeWinBtns.classList.remove('upgrade__btns--show');
         upgradeBodySpine.state.setAnimation(0, 'idle', true);
         upgradeHandsSpine.state.setAnimation(0, 'idle', true);
+        upgradeLootBodySpine.state.setAnimation(0, 'idle', true);
+        upgradeLootHandsSpine.state.setAnimation(0, 'idle', true);
     });
 
     upgradeRepeatBtn && upgradeRepeatBtn.addEventListener('click', () => {
@@ -868,6 +1072,15 @@ window.addEventListener('DOMContentLoaded', () => {
             }
             if (upgradeBlock.classList.contains('upgrade--fail')) {
                 upgradeBlock.classList.remove('upgrade--fail');
+            }
+            if (upgradeBlock.classList.contains('upgrade--loot')) {
+                upgradeBlock.classList.remove('upgrade--loot');
+            }
+            if (upgradeBlock.classList.contains('upgrade--heist')) {
+                upgradeBlock.classList.remove('upgrade--heist');
+            }
+            if (upgradeBlock.classList.contains('upgrade--rotate-arrow')) {
+                upgradeBlock.classList.remove('upgrade--rotate-arrow');
             }
             if (upgradeBtns.classList.contains('upgrade__btns--hide')) {
                 upgradeBtns.classList.remove('upgrade__btns--hide');

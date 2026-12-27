@@ -1131,7 +1131,7 @@
 	</div>
 </header>
     <main>
-        <div class="upgrade js-upgrade" style="--rotation-arrow-round: 25deg">
+        <div class="upgrade js-upgrade" style="--rotation-arrow-round: 180deg; --rotation-loot-arrow-round: 170deg; --rotation-heist-arrow-round: 190deg; --rotation-heist-arrow-round-2: 270deg;">
     <div class="container">
         <h1 class="upgrade__title page-title page-title--upgrade">
             <img src="./images/svg/upgrade-yellow-arrow.svg" alt="" aria-hidden="true">
@@ -1145,12 +1145,22 @@
                 atlas="./spine/body/character_body.atlas"
                 skeleton="./spine/body/character_body.json"
                 fit="contain"
+                animation="idle"
                 animation-bounds="magic_idle">
+            </spine-skeleton>
+            <spine-skeleton
+                identifier="upgrade-loot-body"
+                class="upgrade__spine-skel"
+                overlay-id="body"
+                atlas="./spine/body-loot/character_body.atlas"
+                skeleton="./spine/body-loot/character_body.json"
+                fit="contain"
+                animation="idle">
             </spine-skeleton>
             <spine-overlay overlay-id="body"></spine-overlay>
         </div>
         <div class="upgrade__body">
-            <a href="./event-halloween.html" class="upgrade__event-link">Ссылка на ивент</a>
+            <!-- <a href="./event-halloween.html" class="upgrade__event-link">Ссылка на ивент</a> -->
             <div class="upgrade__part-left">
                 <div class="upgrade__skin-container">
                     <div class="upgrade__skin ">
@@ -1213,7 +1223,33 @@
                                     <span class="upgrade__fail-provably">Вы можете проверить честность через <a href="#">Provably Fair</a></span>   
                                 </div>
                             </div>
-                            <div class="upgrade__provability-arrow"></div>
+                            <div class="upgrade__provability-arrow js-provability-arrow"></div>
+                        </div>
+                        <div class="upgrade__loot-sector"></div>
+                        <div class="upgrade__loot-wheel">
+                            <div class="upgrade__loot-wheel-sector upgrade__loot-wheel-sector--top">
+                                <div class="upgrade__loot-wheel-sector-content">
+                                    <span>x3</span>
+                                </div>
+                            </div>
+
+                            <div class="upgrade__loot-wheel-sector upgrade__loot-wheel-sector--right">
+                                <div class="upgrade__loot-wheel-sector-content">
+                                    <span>x4</span>
+                                </div>
+                            </div>
+
+                            <div class="upgrade__loot-wheel-sector upgrade__loot-wheel-sector--bottom">
+                                <div class="upgrade__loot-wheel-sector-content">
+                                    <span>heist</span>
+                                </div>
+                            </div>
+
+                            <div class="upgrade__loot-wheel-sector upgrade__loot-wheel-sector--left">
+                                <div class="upgrade__loot-wheel-sector-content">
+                                    <span>x2</span>
+                                </div>
+                            </div>
                         </div>
                     </div>
                 </div>
@@ -1243,9 +1279,9 @@
                         <div class="upgrade__coefficientes">
                             <input 
                                 type="checkbox" 
-                                name="upgrade-magic" 
+                                name="upgrade-mode" 
                                 id="upgrade-magic"
-                                class="js-upgrade-magic-toggle">
+                                class="js-coefficient js-upgrade-magic-toggle">
                             <label for="upgrade-magic" class="magic">
                                 <span class="sr-only">Магический режим</span>
                                 <svg aria-hidden="true">
@@ -1336,6 +1372,15 @@
                 skeleton="./spine/hands/character_hands.json"
                 fit="contain"
                 animation-bounds="magic_idle">
+            </spine-skeleton>
+            <spine-skeleton
+                identifier="upgrade-loot-hands"
+                class="upgrade__spine-skel"
+                overlay-id="hands"
+                atlas="./spine/hands-loot/character_hands.atlas"
+                skeleton="./spine/hands-loot/character_hands.json"
+                fit="contain"
+                animation="idle">
             </spine-skeleton>
             <spine-overlay overlay-id="hands"></spine-overlay>
         </div>
